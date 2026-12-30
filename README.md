@@ -1,4 +1,6 @@
-# Whose stroke was it?
+# Clinical Notes to Coded Records
+
+**Whose stroke was it?**
 
 "Mum had a stroke." Get that wrong and it is on her daughter's record for life.
 
