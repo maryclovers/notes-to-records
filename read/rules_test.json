@@ -1,0 +1,1822 @@
+{
+ "t01": {
+  "items": [
+   {
+    "words": "Type 2 diabetes",
+    "kind": "problem",
+    "name": "type 2 diabetes",
+    "when": "now"
+   },
+   {
+    "words": "HbA1c now 71",
+    "kind": "result",
+    "name": "hba1c",
+    "when": "now"
+   },
+   {
+    "words": "Metformin 1g BD",
+    "kind": "medicine",
+    "name": "metformin",
+    "when": "now"
+   },
+   {
+    "words": "gliclazide 80mg OM",
+    "kind": "medicine",
+    "name": "gliclazide",
+    "when": "now"
+   },
+   {
+    "words": "Weight 104kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   },
+   {
+    "words": "BP 138/82",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   }
+  ]
+ },
+ "t02": {
+  "items": [
+   {
+    "words": "COPD in clinic",
+    "kind": "problem",
+    "name": "copd",
+    "when": "now"
+   },
+   {
+    "words": "She uses tiotropium 18 micrograms once a day",
+    "kind": "medicine",
+    "name": "tiotropium",
+    "when": "planned"
+   },
+   {
+    "words": "salbutamol as required",
+    "kind": "medicine",
+    "name": "salbutamol",
+    "when": "now"
+   },
+   {
+    "words": "Oxygen saturations were 91%",
+    "kind": "result",
+    "name": "oxygen level",
+    "when": "now"
+   },
+   {
+    "words": "She has never had asthma",
+    "kind": "problem",
+    "name": "asthma",
+    "when": "not present"
+   },
+   {
+    "words": "She is allergic to penicillin",
+    "kind": "allergy",
+    "name": "penicillin",
+    "when": "now"
+   }
+  ]
+ },
+ "t03": {
+  "items": [
+   {
+    "words": "DVT confirmed on scan R leg",
+    "kind": "problem",
+    "name": "deep vein thrombosis",
+    "when": "now"
+   },
+   {
+    "words": "Apixaban 10mg BD for a week then 5mg BD",
+    "kind": "medicine",
+    "name": "apixaban",
+    "when": "now"
+   },
+   {
+    "words": "Aspirin stopped",
+    "kind": "medicine",
+    "name": "aspirin",
+    "when": "stopped"
+   },
+   {
+    "words": "Hb 131",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   },
+   {
+    "words": "creat 88",
+    "kind": "result",
+    "name": "creatinine",
+    "when": "now"
+   },
+   {
+    "words": "No signs of cellulitis",
+    "kind": "problem",
+    "name": "cellulitis",
+    "when": "not present"
+   }
+  ]
+ },
+ "t04": {
+  "items": [
+   {
+    "words": "Gout again",
+    "kind": "problem",
+    "name": "gout",
+    "when": "now"
+   },
+   {
+    "words": "Urate 512",
+    "kind": "result",
+    "name": "urate",
+    "when": "now"
+   },
+   {
+    "words": "Colchicine 500 mcg BD now",
+    "kind": "medicine",
+    "name": "colchicine",
+    "when": "now"
+   },
+   {
+    "words": "will start allopurinol once it settles",
+    "kind": "medicine",
+    "name": "allopurinol",
+    "when": "planned"
+   },
+   {
+    "words": "CKD 3",
+    "kind": "problem",
+    "name": "chronic kidney disease stage 3",
+    "when": "now"
+   },
+   {
+    "words": "eGFR 44",
+    "kind": "result",
+    "name": "egfr",
+    "when": "now"
+   },
+   {
+    "words": "so no ibuprofen",
+    "kind": "medicine",
+    "name": "ibuprofen",
+    "when": "not present"
+   }
+  ]
+ },
+ "t05": {
+  "items": [
+   {
+    "words": "high blood pressure. 162/94 today",
+    "kind": "problem",
+    "name": "high blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "high blood pressure. 162/94 today",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "On ramipril 10mg once a day",
+    "kind": "medicine",
+    "name": "ramipril",
+    "when": "planned"
+   },
+   {
+    "words": "Could not take amlodipine",
+    "kind": "medicine",
+    "name": "amlodipine",
+    "when": "not present"
+   },
+   {
+    "words": "ankles swelled. 78.4 kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   }
+  ]
+ },
+ "t06": {
+  "items": [
+   {
+    "words": "Husband says she is maybe having a stroke",
+    "kind": "problem",
+    "name": "stroke",
+    "when": "family"
+   },
+   {
+    "words": "She has AF",
+    "kind": "problem",
+    "name": "atrial fibrillation",
+    "when": "now"
+   },
+   {
+    "words": "takes warfarin 3mg at night",
+    "kind": "medicine",
+    "name": "warfarin",
+    "when": "now"
+   },
+   {
+    "words": "Last INR 1.4",
+    "kind": "result",
+    "name": "inr",
+    "when": "past"
+   }
+  ]
+ },
+ "t07": {
+  "items": [
+   {
+    "words": "Epilepsy",
+    "kind": "problem",
+    "name": "epilepsy",
+    "when": "now"
+   },
+   {
+    "words": "Levetiracetam 750mg BD",
+    "kind": "medicine",
+    "name": "levetiracetam",
+    "when": "now"
+   },
+   {
+    "words": "Came off sodium valproate as she wants a baby",
+    "kind": "medicine",
+    "name": "sodium valproate",
+    "when": "stopped"
+   },
+   {
+    "words": "Came off sodium valproate as she wants a baby",
+    "kind": "medicine",
+    "name": "sodium valproate",
+    "when": "stopped"
+   },
+   {
+    "words": "Folic acid 5mg OD",
+    "kind": "medicine",
+    "name": "folic acid",
+    "when": "now"
+   }
+  ]
+ },
+ "t08": {
+  "items": [
+   {
+    "words": "Post op day 1 knee replacement for osteoarthritis",
+    "kind": "problem",
+    "name": "osteoarthritis",
+    "when": "now"
+   },
+   {
+    "words": "Paracetamol 1g QDS",
+    "kind": "medicine",
+    "name": "paracetamol",
+    "when": "now"
+   },
+   {
+    "words": "codeine 30mg QDS",
+    "kind": "medicine",
+    "name": "codeine",
+    "when": "now"
+   },
+   {
+    "words": "HR 96",
+    "kind": "result",
+    "name": "pulse",
+    "when": "now"
+   },
+   {
+    "words": "BP 104/62",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "T 37.2",
+    "kind": "result",
+    "name": "temperature",
+    "when": "now"
+   },
+   {
+    "words": "Hb 92",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   },
+   {
+    "words": "Morphine made her confused",
+    "kind": "allergy",
+    "name": "morphine",
+    "when": "now"
+   }
+  ]
+ },
+ "t09": {
+  "items": [
+   {
+    "words": "migraines",
+    "kind": "problem",
+    "name": "migraine",
+    "when": "now"
+   },
+   {
+    "words": "She has tried amitriptyline without benefit",
+    "kind": "medicine",
+    "name": "amitriptyline",
+    "when": "not present"
+   },
+   {
+    "words": "I have started candesartan 4 mg daily",
+    "kind": "medicine",
+    "name": "candesartan",
+    "when": "now"
+   },
+   {
+    "words": "Her blood pressure was 118/70",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "past"
+   },
+   {
+    "words": "There is a family history of epilepsy in a brother",
+    "kind": "problem",
+    "name": "epilepsy",
+    "when": "family"
+   }
+  ]
+ },
+ "t10": {
+  "items": [
+   {
+    "words": "HF",
+    "kind": "problem",
+    "name": "heart failure",
+    "when": "now"
+   },
+   {
+    "words": "Wt 96.2",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   },
+   {
+    "words": "Furosemide 80mg OD",
+    "kind": "medicine",
+    "name": "furosemide",
+    "when": "now"
+   },
+   {
+    "words": "Bisoprolol 5mg OD",
+    "kind": "medicine",
+    "name": "bisoprolol",
+    "when": "now"
+   },
+   {
+    "words": "Spironolactone held",
+    "kind": "medicine",
+    "name": "spironolactone",
+    "when": "stopped"
+   },
+   {
+    "words": "K+ 5.9",
+    "kind": "result",
+    "name": "potassium",
+    "when": "now"
+   },
+   {
+    "words": "Na 129",
+    "kind": "result",
+    "name": "sodium",
+    "when": "now"
+   }
+  ]
+ },
+ "t11": {
+  "items": [
+   {
+    "words": "UTI",
+    "kind": "problem",
+    "name": "urinary tract infection",
+    "when": "now"
+   },
+   {
+    "words": "Nitrofurantoin 50mg four times a day 3 days",
+    "kind": "medicine",
+    "name": "nitrofurantoin",
+    "when": "now"
+   },
+   {
+    "words": "Trimethoprim brings her out in hives",
+    "kind": "allergy",
+    "name": "trimethoprim",
+    "when": "now"
+   },
+   {
+    "words": "Temp 37.9",
+    "kind": "result",
+    "name": "temperature",
+    "when": "now"
+   }
+  ]
+ },
+ "t12": {
+  "items": [
+   {
+    "words": "Osteoporosis after a wrist fracture",
+    "kind": "problem",
+    "name": "osteoporosis",
+    "when": "now"
+   },
+   {
+    "words": "Alendronic acid 70mg every Sunday",
+    "kind": "medicine",
+    "name": "alendronic acid",
+    "when": "now"
+   },
+   {
+    "words": "Reflux is better on lansoprazole 15mg. eGFR 61",
+    "kind": "problem",
+    "name": "acid reflux",
+    "when": "now"
+   },
+   {
+    "words": "Reflux is better on lansoprazole 15mg. eGFR 61",
+    "kind": "medicine",
+    "name": "lansoprazole",
+    "when": "now"
+   },
+   {
+    "words": "Reflux is better on lansoprazole 15mg. eGFR 61",
+    "kind": "result",
+    "name": "egfr",
+    "when": "now"
+   },
+   {
+    "words": "Her mother had osteoporosis as well",
+    "kind": "problem",
+    "name": "osteoporosis",
+    "when": "family"
+   }
+  ]
+ },
+ "t13": {
+  "items": [
+   {
+    "words": "R/V clinic RA",
+    "kind": "problem",
+    "name": "rheumatoid arthritis",
+    "when": "now"
+   },
+   {
+    "words": "MTX 20mg weekly",
+    "kind": "medicine",
+    "name": "methotrexate",
+    "when": "now"
+   },
+   {
+    "words": "Folic acid 5mg",
+    "kind": "medicine",
+    "name": "folic acid",
+    "when": "now"
+   },
+   {
+    "words": "CRP 34",
+    "kind": "result",
+    "name": "crp",
+    "when": "now"
+   }
+  ]
+ },
+ "t14": {
+  "items": [
+   {
+    "words": "Iron deficiency anaemia",
+    "kind": "problem",
+    "name": "iron deficiency anaemia",
+    "when": "now"
+   },
+   {
+    "words": "haemoglobin 86",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   },
+   {
+    "words": "Ferrous sulfate 200mg once daily",
+    "kind": "medicine",
+    "name": "ferrous sulfate",
+    "when": "planned"
+   }
+  ]
+ },
+ "t15": {
+  "items": [
+   {
+    "words": "this gentleman had an MI in October",
+    "kind": "problem",
+    "name": "heart attack",
+    "when": "now"
+   },
+   {
+    "words": "He now takes aspirin 75 mg",
+    "kind": "medicine",
+    "name": "aspirin",
+    "when": "now"
+   },
+   {
+    "words": "clopidogrel 75 mg",
+    "kind": "medicine",
+    "name": "clopidogrel",
+    "when": "now"
+   },
+   {
+    "words": "atorvastatin 80 mg at night",
+    "kind": "medicine",
+    "name": "atorvastatin",
+    "when": "now"
+   },
+   {
+    "words": "bisoprolol 1.25 mg",
+    "kind": "medicine",
+    "name": "bisoprolol",
+    "when": "now"
+   },
+   {
+    "words": "BP 126/74",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "pulse 58",
+    "kind": "result",
+    "name": "pulse",
+    "when": "now"
+   },
+   {
+    "words": "He has had no angina since",
+    "kind": "problem",
+    "name": "angina",
+    "when": "not present"
+   }
+  ]
+ },
+ "t16": {
+  "items": [
+   {
+    "words": "BPH",
+    "kind": "problem",
+    "name": "enlarged prostate",
+    "when": "now"
+   },
+   {
+    "words": "Start tamsulosin 400 micrograms OD",
+    "kind": "medicine",
+    "name": "tamsulosin",
+    "when": "now"
+   },
+   {
+    "words": "BP 112/68",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "HTN",
+    "kind": "problem",
+    "name": "high blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "losartan 50mg OD",
+    "kind": "medicine",
+    "name": "losartan",
+    "when": "now"
+   }
+  ]
+ },
+ "t17": {
+  "items": [
+   {
+    "words": "Asthma attack",
+    "kind": "problem",
+    "name": "asthma",
+    "when": "now"
+   },
+   {
+    "words": "Asthmatic",
+    "kind": "problem",
+    "name": "asthma",
+    "when": "now"
+   },
+   {
+    "words": "PF 210",
+    "kind": "result",
+    "name": "peak flow",
+    "when": "now"
+   },
+   {
+    "words": "Sats 94%",
+    "kind": "result",
+    "name": "oxygen level",
+    "when": "now"
+   },
+   {
+    "words": "HR 118",
+    "kind": "result",
+    "name": "pulse",
+    "when": "now"
+   },
+   {
+    "words": "Prednisolone 40mg OD 5 days",
+    "kind": "medicine",
+    "name": "prednisolone",
+    "when": "now"
+   },
+   {
+    "words": "Pen allergic",
+    "kind": "allergy",
+    "name": "penicillin",
+    "when": "now"
+   },
+   {
+    "words": "No pneumonia on X-ray",
+    "kind": "problem",
+    "name": "pneumonia",
+    "when": "not present"
+   }
+  ]
+ },
+ "t18": {
+  "items": [
+   {
+    "words": "Anxiety",
+    "kind": "problem",
+    "name": "anxiety",
+    "when": "now"
+   },
+   {
+    "words": "Sertraline 100mg",
+    "kind": "medicine",
+    "name": "sertraline",
+    "when": "now"
+   }
+  ]
+ },
+ "t19": {
+  "items": [
+   {
+    "words": "T1DM since age 9",
+    "kind": "problem",
+    "name": "type 1 diabetes",
+    "when": "now"
+   },
+   {
+    "words": "Glargine 22 units at bedtime",
+    "kind": "medicine",
+    "name": "insulin glargine",
+    "when": "now"
+   },
+   {
+    "words": "HbA1c 66",
+    "kind": "result",
+    "name": "hba1c",
+    "when": "now"
+   },
+   {
+    "words": "Two hypos this month. 63kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   }
+  ]
+ },
+ "t20": {
+  "items": [
+   {
+    "words": "Community acquired pneumonia",
+    "kind": "problem",
+    "name": "pneumonia",
+    "when": "now"
+   },
+   {
+    "words": "Amoxicillin 500mg TDS to finish 3 Jan",
+    "kind": "medicine",
+    "name": "amoxicillin",
+    "when": "now"
+   },
+   {
+    "words": "Clarithromycin given in hospital",
+    "kind": "medicine",
+    "name": "clarithromycin",
+    "when": "now"
+   },
+   {
+    "words": "Ramipril restarted",
+    "kind": "medicine",
+    "name": "ramipril",
+    "when": "now"
+   },
+   {
+    "words": "CRP 41",
+    "kind": "result",
+    "name": "crp",
+    "when": "now"
+   },
+   {
+    "words": "peak 233. eGFR 58",
+    "kind": "result",
+    "name": "egfr",
+    "when": "now"
+   }
+  ]
+ },
+ "t21": {
+  "items": [
+   {
+    "words": "T2DM",
+    "kind": "problem",
+    "name": "type 2 diabetes",
+    "when": "now"
+   },
+   {
+    "words": "surrounding cellulitis",
+    "kind": "problem",
+    "name": "cellulitis",
+    "when": "now"
+   },
+   {
+    "words": "Fluclox 1g QDS. 38.4 deg",
+    "kind": "medicine",
+    "name": "flucloxacillin",
+    "when": "now"
+   }
+  ]
+ },
+ "t22": {
+  "items": [
+   {
+    "words": "AF",
+    "kind": "problem",
+    "name": "atrial fibrillation",
+    "when": "now"
+   },
+   {
+    "words": "apixaban 2.5mg BD",
+    "kind": "medicine",
+    "name": "apixaban",
+    "when": "now"
+   },
+   {
+    "words": "Lying BP 98/54",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "Stop ramipril today",
+    "kind": "medicine",
+    "name": "ramipril",
+    "when": "stopped"
+   },
+   {
+    "words": "Na 131",
+    "kind": "result",
+    "name": "sodium",
+    "when": "now"
+   },
+   {
+    "words": "K 3.4",
+    "kind": "result",
+    "name": "potassium",
+    "when": "now"
+   }
+  ]
+ },
+ "t23": {
+  "items": [
+   {
+    "words": "Simvastatin 40mg nocte",
+    "kind": "medicine",
+    "name": "simvastatin",
+    "when": "now"
+   },
+   {
+    "words": "clarithromycin 500mg BD from the walk-in centre",
+    "kind": "medicine",
+    "name": "clarithromycin",
+    "when": "past"
+   },
+   {
+    "words": "High cholesterol",
+    "kind": "problem",
+    "name": "high cholesterol",
+    "when": "now"
+   }
+  ]
+ },
+ "t24": {
+  "items": [
+   {
+    "words": "Hypothyroid",
+    "kind": "problem",
+    "name": "underactive thyroid",
+    "when": "now"
+   },
+   {
+    "words": "levothyroxine 125mcg OD",
+    "kind": "medicine",
+    "name": "levothyroxine",
+    "when": "now"
+   },
+   {
+    "words": "TSH 0.1 so too much",
+    "kind": "result",
+    "name": "tsh",
+    "when": "now"
+   },
+   {
+    "words": "Pulse 92",
+    "kind": "result",
+    "name": "pulse",
+    "when": "now"
+   },
+   {
+    "words": "No AF on ECG",
+    "kind": "problem",
+    "name": "atrial fibrillation",
+    "when": "not present"
+   }
+  ]
+ },
+ "t25": {
+  "items": [
+   {
+    "words": "she has psoriasis on the elbows",
+    "kind": "problem",
+    "name": "psoriasis",
+    "when": "now"
+   },
+   {
+    "words": "If creams fail we could think about methotrexate",
+    "kind": "medicine",
+    "name": "methotrexate",
+    "when": "planned"
+   },
+   {
+    "words": "BP 141/88",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "weight 88 kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   }
+  ]
+ },
+ "t26": {
+  "items": [
+   {
+    "words": "Stroke in September",
+    "kind": "problem",
+    "name": "stroke",
+    "when": "now"
+   },
+   {
+    "words": "Clopidogrel 75mg OD",
+    "kind": "medicine",
+    "name": "clopidogrel",
+    "when": "now"
+   },
+   {
+    "words": "atorvastatin 40mg ON",
+    "kind": "medicine",
+    "name": "atorvastatin",
+    "when": "now"
+   },
+   {
+    "words": "amlodipine 10mg OD",
+    "kind": "medicine",
+    "name": "amlodipine",
+    "when": "now"
+   },
+   {
+    "words": "BP 144/80",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "Aspirin gave him a stomach bleed",
+    "kind": "allergy",
+    "name": "aspirin",
+    "when": "now"
+   }
+  ]
+ },
+ "t27": {
+  "items": [
+   {
+    "words": "Child's mum worried about eczema",
+    "kind": "problem",
+    "name": "eczema",
+    "when": "family"
+   },
+   {
+    "words": "Dad has asthma",
+    "kind": "problem",
+    "name": "asthma",
+    "when": "family"
+   },
+   {
+    "words": "Wt 14.2 kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   },
+   {
+    "words": "T 36.8",
+    "kind": "result",
+    "name": "temperature",
+    "when": "now"
+   },
+   {
+    "words": "Egg allergy",
+    "kind": "allergy",
+    "name": "egg",
+    "when": "now"
+   }
+  ]
+ },
+ "t28": {
+  "items": [
+   {
+    "words": "Angina",
+    "kind": "problem",
+    "name": "angina",
+    "when": "now"
+   },
+   {
+    "words": "Bisoprolol 10mg",
+    "kind": "medicine",
+    "name": "bisoprolol",
+    "when": "now"
+   },
+   {
+    "words": "aspirin 75mg",
+    "kind": "medicine",
+    "name": "aspirin",
+    "when": "now"
+   },
+   {
+    "words": "HR 52",
+    "kind": "result",
+    "name": "pulse",
+    "when": "now"
+   },
+   {
+    "words": "Diltiazem was stopped before the bisoprolol went in",
+    "kind": "medicine",
+    "name": "bisoprolol",
+    "when": "stopped"
+   }
+  ]
+ },
+ "t29": {
+  "items": [
+   {
+    "words": "CKD stage 3. eGFR 38",
+    "kind": "problem",
+    "name": "chronic kidney disease stage 3",
+    "when": "now"
+   },
+   {
+    "words": "CKD stage 3. eGFR 38",
+    "kind": "result",
+    "name": "egfr",
+    "when": "now"
+   },
+   {
+    "words": "Potassium 5.4",
+    "kind": "result",
+    "name": "potassium",
+    "when": "now"
+   },
+   {
+    "words": "Dapagliflozin 10mg OD started",
+    "kind": "medicine",
+    "name": "dapagliflozin",
+    "when": "now"
+   },
+   {
+    "words": "Ramipril 2.5mg OD",
+    "kind": "medicine",
+    "name": "ramipril",
+    "when": "now"
+   },
+   {
+    "words": "Avoid naproxen",
+    "kind": "allergy",
+    "name": "naproxen",
+    "when": "now"
+   }
+  ]
+ },
+ "t30": {
+  "items": [
+   {
+    "words": "Hb 104",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   },
+   {
+    "words": "CRP 8",
+    "kind": "result",
+    "name": "crp",
+    "when": "now"
+   },
+   {
+    "words": "Takes naproxen 500mg BD for back pain",
+    "kind": "medicine",
+    "name": "naproxen",
+    "when": "now"
+   },
+   {
+    "words": "with omeprazole 20mg OD",
+    "kind": "medicine",
+    "name": "omeprazole",
+    "when": "now"
+   }
+  ]
+ },
+ "t31": {
+  "items": [
+   {
+    "words": "HFrEF",
+    "kind": "problem",
+    "name": "heart failure",
+    "when": "now"
+   },
+   {
+    "words": "Furosemide 40mg BD",
+    "kind": "medicine",
+    "name": "furosemide",
+    "when": "now"
+   },
+   {
+    "words": "spironolactone 25mg OD",
+    "kind": "medicine",
+    "name": "spironolactone",
+    "when": "now"
+   },
+   {
+    "words": "dapagliflozin 10mg OD",
+    "kind": "medicine",
+    "name": "dapagliflozin",
+    "when": "now"
+   },
+   {
+    "words": "K 4.8",
+    "kind": "result",
+    "name": "potassium",
+    "when": "now"
+   },
+   {
+    "words": "eGFR 47",
+    "kind": "result",
+    "name": "egfr",
+    "when": "now"
+   },
+   {
+    "words": "wt 71.6",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   },
+   {
+    "words": "Ramipril caused angioedema",
+    "kind": "allergy",
+    "name": "ramipril",
+    "when": "now"
+   }
+  ]
+ },
+ "t32": {
+  "items": [
+   {
+    "words": "Doxycycline 100mg daily for malaria",
+    "kind": "medicine",
+    "name": "doxycycline",
+    "when": "now"
+   },
+   {
+    "words": "No epilepsy",
+    "kind": "problem",
+    "name": "epilepsy",
+    "when": "not present"
+   },
+   {
+    "words": "no depression",
+    "kind": "problem",
+    "name": "depression",
+    "when": "not present"
+   },
+   {
+    "words": "Mild asthma",
+    "kind": "problem",
+    "name": "asthma",
+    "when": "now"
+   },
+   {
+    "words": "salbutamol prn. 70 kg",
+    "kind": "medicine",
+    "name": "salbutamol",
+    "when": "now"
+   },
+   {
+    "words": "salbutamol prn. 70 kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   }
+  ]
+ },
+ "t33": {
+  "items": [
+   {
+    "words": "Gout",
+    "kind": "problem",
+    "name": "gout",
+    "when": "now"
+   },
+   {
+    "words": "Allopurinol 300mg OD",
+    "kind": "medicine",
+    "name": "allopurinol",
+    "when": "now"
+   },
+   {
+    "words": "Urate 298",
+    "kind": "result",
+    "name": "urate",
+    "when": "now"
+   },
+   {
+    "words": "Finished the colchicine",
+    "kind": "medicine",
+    "name": "colchicine",
+    "when": "stopped"
+   },
+   {
+    "words": "Hypertension",
+    "kind": "problem",
+    "name": "high blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "losartan 100mg",
+    "kind": "medicine",
+    "name": "losartan",
+    "when": "now"
+   }
+  ]
+ },
+ "t34": {
+  "items": [
+   {
+    "words": "Query MI",
+    "kind": "problem",
+    "name": "heart attack",
+    "when": "maybe"
+   },
+   {
+    "words": "GORD",
+    "kind": "problem",
+    "name": "acid reflux",
+    "when": "now"
+   },
+   {
+    "words": "Omeprazole 40mg OD for 4 weeks. 150/90",
+    "kind": "medicine",
+    "name": "omeprazole",
+    "when": "now"
+   },
+   {
+    "words": "98% RA",
+    "kind": "problem",
+    "name": "rheumatoid arthritis",
+    "when": "now"
+   }
+  ]
+ },
+ "t35": {
+  "items": [
+   {
+    "words": "he has type two diabetes",
+    "kind": "problem",
+    "name": "type 2 diabetes",
+    "when": "now"
+   },
+   {
+    "words": "stage 3 kidney disease",
+    "kind": "problem",
+    "name": "chronic kidney disease stage 3",
+    "when": "now"
+   },
+   {
+    "words": "Metformin was stopped last month when his eGFR fell",
+    "kind": "medicine",
+    "name": "metformin",
+    "when": "stopped"
+   },
+   {
+    "words": "He takes gliclazide 40 mg twice daily",
+    "kind": "medicine",
+    "name": "gliclazide",
+    "when": "now"
+   },
+   {
+    "words": "HbA1c 69 mmol/mol",
+    "kind": "result",
+    "name": "hba1c",
+    "when": "now"
+   }
+  ]
+ },
+ "t36": {
+  "items": [
+   {
+    "words": "DVT 2 months ago",
+    "kind": "problem",
+    "name": "deep vein thrombosis",
+    "when": "now"
+   },
+   {
+    "words": "Warfarin 4mg",
+    "kind": "medicine",
+    "name": "warfarin",
+    "when": "now"
+   },
+   {
+    "words": "INR 2.6",
+    "kind": "result",
+    "name": "inr",
+    "when": "now"
+   },
+   {
+    "words": "Had ibuprofen 400mg TDS from the supermarket for her knee",
+    "kind": "medicine",
+    "name": "ibuprofen",
+    "when": "past"
+   }
+  ]
+ },
+ "t37": {
+  "items": [
+   {
+    "words": "OA hips",
+    "kind": "problem",
+    "name": "osteoarthritis",
+    "when": "now"
+   },
+   {
+    "words": "heart failure",
+    "kind": "problem",
+    "name": "heart failure",
+    "when": "now"
+   },
+   {
+    "words": "AF",
+    "kind": "problem",
+    "name": "atrial fibrillation",
+    "when": "now"
+   },
+   {
+    "words": "Digoxin 62.5 micrograms OD",
+    "kind": "medicine",
+    "name": "digoxin",
+    "when": "now"
+   },
+   {
+    "words": "Pulse 48",
+    "kind": "result",
+    "name": "pulse",
+    "when": "now"
+   },
+   {
+    "words": "BP 108/60",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "K 3.1",
+    "kind": "result",
+    "name": "potassium",
+    "when": "now"
+   },
+   {
+    "words": "Digoxin toxicity possible",
+    "kind": "medicine",
+    "name": "digoxin",
+    "when": "maybe"
+   }
+  ]
+ },
+ "t38": {
+  "items": [
+   {
+    "words": "COPD flare up",
+    "kind": "problem",
+    "name": "copd",
+    "when": "now"
+   },
+   {
+    "words": "Pred 30mg OD 5/7",
+    "kind": "medicine",
+    "name": "prednisolone",
+    "when": "now"
+   },
+   {
+    "words": "amox 500mg TDS 5/7",
+    "kind": "medicine",
+    "name": "amoxicillin",
+    "when": "now"
+   },
+   {
+    "words": "SpO2 89%",
+    "kind": "result",
+    "name": "oxygen level",
+    "when": "now"
+   },
+   {
+    "words": "temp 37.6",
+    "kind": "result",
+    "name": "temperature",
+    "when": "now"
+   }
+  ]
+ },
+ "t39": {
+  "items": [
+   {
+    "words": "Low iron anaemia after the birth",
+    "kind": "problem",
+    "name": "iron deficiency anaemia",
+    "when": "now"
+   },
+   {
+    "words": "Hb 98",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   },
+   {
+    "words": "Ferrous sulphate 200mg OD",
+    "kind": "medicine",
+    "name": "ferrous sulfate",
+    "when": "now"
+   },
+   {
+    "words": "Had depression after her first",
+    "kind": "problem",
+    "name": "depression",
+    "when": "now"
+   }
+  ]
+ },
+ "t40": {
+  "items": [
+   {
+    "words": "Epilepsy",
+    "kind": "problem",
+    "name": "epilepsy",
+    "when": "now"
+   },
+   {
+    "words": "Sodium valproate 600mg BD. 84kg",
+    "kind": "medicine",
+    "name": "sodium valproate",
+    "when": "now"
+   },
+   {
+    "words": "Sodium valproate 600mg BD. 84kg",
+    "kind": "medicine",
+    "name": "sodium valproate",
+    "when": "now"
+   },
+   {
+    "words": "Sodium valproate 600mg BD. 84kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   },
+   {
+    "words": "Sodium valproate 600mg BD. 84kg",
+    "kind": "result",
+    "name": "sodium",
+    "when": "now"
+   },
+   {
+    "words": "Na 138",
+    "kind": "result",
+    "name": "sodium",
+    "when": "now"
+   },
+   {
+    "words": "Lamotrigine rash in 2019",
+    "kind": "medicine",
+    "name": "lamotrigine",
+    "when": "now"
+   },
+   {
+    "words": "Lamotrigine allergy on record",
+    "kind": "allergy",
+    "name": "lamotrigine",
+    "when": "now"
+   }
+  ]
+ },
+ "t41": {
+  "items": [
+   {
+    "words": "HTN",
+    "kind": "problem",
+    "name": "high blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "raised cholesterol",
+    "kind": "problem",
+    "name": "high cholesterol",
+    "when": "now"
+   },
+   {
+    "words": "Amlodipine 5mg",
+    "kind": "medicine",
+    "name": "amlodipine",
+    "when": "now"
+   },
+   {
+    "words": "simva 20mg. 136/84",
+    "kind": "medicine",
+    "name": "simvastatin",
+    "when": "now"
+   },
+   {
+    "words": "Hb 142",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   },
+   {
+    "words": "creatinine 79",
+    "kind": "result",
+    "name": "creatinine",
+    "when": "now"
+   },
+   {
+    "words": "Latex allergy",
+    "kind": "allergy",
+    "name": "latex",
+    "when": "now"
+   }
+  ]
+ },
+ "t42": {
+  "items": [
+   {
+    "words": "Depression",
+    "kind": "problem",
+    "name": "depression",
+    "when": "now"
+   },
+   {
+    "words": "Feels not anxious but flat",
+    "kind": "problem",
+    "name": "anxiety",
+    "when": "not present"
+   },
+   {
+    "words": "Citalopram 20mg",
+    "kind": "medicine",
+    "name": "citalopram",
+    "when": "now"
+   },
+   {
+    "words": "Amitriptyline 10mg at night for sleep",
+    "kind": "medicine",
+    "name": "amitriptyline",
+    "when": "now"
+   }
+  ]
+ },
+ "t43": {
+  "items": [
+   {
+    "words": "Water infection",
+    "kind": "problem",
+    "name": "urinary tract infection",
+    "when": "now"
+   },
+   {
+    "words": "Trimethoprim 200mg BD 3 days",
+    "kind": "medicine",
+    "name": "trimethoprim",
+    "when": "now"
+   },
+   {
+    "words": "Rheumatoid",
+    "kind": "problem",
+    "name": "rheumatoid arthritis",
+    "when": "now"
+   },
+   {
+    "words": "on methotrexate 10mg weekly",
+    "kind": "medicine",
+    "name": "methotrexate",
+    "when": "now"
+   },
+   {
+    "words": "Trimethoprim cancelled",
+    "kind": "medicine",
+    "name": "trimethoprim",
+    "when": "stopped"
+   }
+  ]
+ },
+ "t44": {
+  "items": [
+   {
+    "words": "he had a heart attack in 2011",
+    "kind": "problem",
+    "name": "heart attack",
+    "when": "now"
+   },
+   {
+    "words": "He has stable angina",
+    "kind": "problem",
+    "name": "angina",
+    "when": "now"
+   },
+   {
+    "words": "Aspirin 75 mg once a day",
+    "kind": "medicine",
+    "name": "aspirin",
+    "when": "planned"
+   },
+   {
+    "words": "atorvastatin 80 mg",
+    "kind": "medicine",
+    "name": "atorvastatin",
+    "when": "now"
+   },
+   {
+    "words": "Blood pressure 128/76",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "weight 90 kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   },
+   {
+    "words": "Both parents had type 2 diabetes",
+    "kind": "problem",
+    "name": "type 2 diabetes",
+    "when": "family"
+   }
+  ]
+ },
+ "t45": {
+  "items": [
+   {
+    "words": "Migraine",
+    "kind": "problem",
+    "name": "migraine",
+    "when": "now"
+   },
+   {
+    "words": "Amitriptyline 25mg ON",
+    "kind": "medicine",
+    "name": "amitriptyline",
+    "when": "now"
+   },
+   {
+    "words": "BP 122/80",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "Codeine makes her vomit",
+    "kind": "allergy",
+    "name": "codeine",
+    "when": "now"
+   }
+  ]
+ },
+ "t46": {
+  "items": [
+   {
+    "words": "Hypothyroidism",
+    "kind": "problem",
+    "name": "underactive thyroid",
+    "when": "now"
+   },
+   {
+    "words": "TSH 2.4",
+    "kind": "result",
+    "name": "tsh",
+    "when": "now"
+   },
+   {
+    "words": "happy on levothyroxine 0.05mg OD",
+    "kind": "medicine",
+    "name": "levothyroxine",
+    "when": "now"
+   },
+   {
+    "words": "Osteoporosis",
+    "kind": "problem",
+    "name": "osteoporosis",
+    "when": "now"
+   },
+   {
+    "words": "alendronate 70mg once weekly. eGFR 72",
+    "kind": "medicine",
+    "name": "alendronic acid",
+    "when": "planned"
+   },
+   {
+    "words": "alendronate 70mg once weekly. eGFR 72",
+    "kind": "result",
+    "name": "egfr",
+    "when": "planned"
+   }
+  ]
+ },
+ "t47": {
+  "items": [
+   {
+    "words": "CRP 287",
+    "kind": "result",
+    "name": "crp",
+    "when": "now"
+   },
+   {
+    "words": "?pneumonia ?UTI",
+    "kind": "problem",
+    "name": "urinary tract infection",
+    "when": "maybe"
+   },
+   {
+    "words": "?pneumonia ?UTI",
+    "kind": "problem",
+    "name": "pneumonia",
+    "when": "maybe"
+   },
+   {
+    "words": "Penicillin anaphylaxis",
+    "kind": "allergy",
+    "name": "penicillin",
+    "when": "now"
+   },
+   {
+    "words": "Doxycycline 100mg BD",
+    "kind": "medicine",
+    "name": "doxycycline",
+    "when": "now"
+   },
+   {
+    "words": "BP 92/50",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "HR 124",
+    "kind": "result",
+    "name": "pulse",
+    "when": "now"
+   }
+  ]
+ },
+ "t48": {
+  "items": [
+   {
+    "words": "T2DM",
+    "kind": "problem",
+    "name": "type 2 diabetes",
+    "when": "now"
+   },
+   {
+    "words": "Lantus 14u at night",
+    "kind": "medicine",
+    "name": "insulin glargine",
+    "when": "now"
+   },
+   {
+    "words": "Metformin 500mg",
+    "kind": "medicine",
+    "name": "metformin",
+    "when": "now"
+   },
+   {
+    "words": "HbA1c 84",
+    "kind": "result",
+    "name": "hba1c",
+    "when": "now"
+   }
+  ]
+ },
+ "t49": {
+  "items": [
+   {
+    "words": "Enlarged prostate",
+    "kind": "problem",
+    "name": "enlarged prostate",
+    "when": "now"
+   },
+   {
+    "words": "tamsulosin 0.4mg",
+    "kind": "medicine",
+    "name": "tamsulosin",
+    "when": "now"
+   },
+   {
+    "words": "Osteoarthritis",
+    "kind": "problem",
+    "name": "osteoarthritis",
+    "when": "now"
+   },
+   {
+    "words": "paracetamol 500mg QDS",
+    "kind": "medicine",
+    "name": "paracetamol",
+    "when": "now"
+   },
+   {
+    "words": "Naproxen stopped",
+    "kind": "medicine",
+    "name": "naproxen",
+    "when": "stopped"
+   },
+   {
+    "words": "Hb 109",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   },
+   {
+    "words": "Lansoprazole 30mg BD",
+    "kind": "medicine",
+    "name": "lansoprazole",
+    "when": "now"
+   }
+  ]
+ },
+ "t50": {
+  "items": [
+   {
+    "words": "Psoriasis much better",
+    "kind": "problem",
+    "name": "psoriasis",
+    "when": "now"
+   },
+   {
+    "words": "Methotrexate 7.5mg once a week",
+    "kind": "medicine",
+    "name": "methotrexate",
+    "when": "planned"
+   },
+   {
+    "words": "folic acid 5mg once a week",
+    "kind": "medicine",
+    "name": "folic acid",
+    "when": "planned"
+   },
+   {
+    "words": "Creat 91",
+    "kind": "result",
+    "name": "creatinine",
+    "when": "now"
+   },
+   {
+    "words": "Hb 127",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   }
+  ]
+ }
+}

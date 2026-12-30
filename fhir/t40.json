@@ -1,0 +1,197 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:099d2667-e4b5-5b5d-abd0-1fd7a0ac91d8",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t40"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fbd928f2-f5ea-5d19-b80a-f72d8565099f",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "84757009",
+       "display": "Epilepsy"
+      }
+     ],
+     "text": "epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:099d2667-e4b5-5b5d-abd0-1fd7a0ac91d8"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Epilepsy"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:abb1bfda-4c26-5acf-87e6-2b2119a76efb",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387481005"
+      }
+     ],
+     "text": "sodium valproate"
+    },
+    "subject": {
+     "reference": "urn:uuid:099d2667-e4b5-5b5d-abd0-1fd7a0ac91d8"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Sodium valproate 600mg BD",
+      "timing": {
+       "repeat": {
+        "frequency": 2,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 600,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Sodium valproate 600mg BD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b7a83e7a-6abd-5029-a0e6-a82c36d324e1",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2951-2"
+      }
+     ],
+     "text": "sodium"
+    },
+    "subject": {
+     "reference": "urn:uuid:099d2667-e4b5-5b5d-abd0-1fd7a0ac91d8"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Na 138"
+     }
+    ],
+    "valueQuantity": {
+     "value": 138,
+     "unit": "mmol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b855ab47-edc3-571f-90f8-c929e85f6fd0",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387562000"
+      }
+     ],
+     "text": "lamotrigine"
+    },
+    "patient": {
+     "reference": "urn:uuid:099d2667-e4b5-5b5d-abd0-1fd7a0ac91d8"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Lamotrigine allergy"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e412e3e5-6d64-5fa0-9082-8ec500c120ac",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t18"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cb8f2fd3-7186-580a-8142-0ea267fe6a6d",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "48694002",
+       "display": "Anxiety"
+      }
+     ],
+     "text": "anxiety"
+    },
+    "subject": {
+     "reference": "urn:uuid:e412e3e5-6d64-5fa0-9082-8ec500c120ac"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Anxiety"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3e3a9137-72c6-5e08-af86-d29d0e3a44b9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372594008"
+      }
+     ],
+     "text": "sertraline"
+    },
+    "subject": {
+     "reference": "urn:uuid:e412e3e5-6d64-5fa0-9082-8ec500c120ac"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Sertraline 100mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 100,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Sertraline 100mg"
+     }
+    ]
+   }
+  }
+ ]
+}

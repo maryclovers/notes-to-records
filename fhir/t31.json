@@ -1,0 +1,333 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:5ff4a2a1-2e4a-57d8-8070-5a59b6ff15fe",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t31"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7867c844-28dc-572f-8cc5-766f2ec1a47e",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "84114007",
+       "display": "Heart failure"
+      }
+     ],
+     "text": "heart failure"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ff4a2a1-2e4a-57d8-8070-5a59b6ff15fe"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: HFrEF"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7483c71a-4bd1-5e62-8231-4de059663f9b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387475002"
+      }
+     ],
+     "text": "furosemide"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ff4a2a1-2e4a-57d8-8070-5a59b6ff15fe"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Furosemide 40mg BD",
+      "timing": {
+       "repeat": {
+        "frequency": 2,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 40,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Furosemide 40mg BD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b509553b-24b2-5235-862f-76a6d94a0ff8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387078006"
+      }
+     ],
+     "text": "spironolactone"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ff4a2a1-2e4a-57d8-8070-5a59b6ff15fe"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "spironolactone 25mg OD",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 25,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: spironolactone 25mg OD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:93ebb15a-4d1a-5c43-898d-80c0d8dd2168",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "703674001"
+      }
+     ],
+     "text": "dapagliflozin"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ff4a2a1-2e4a-57d8-8070-5a59b6ff15fe"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "dapagliflozin 10mg OD",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 10,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: dapagliflozin 10mg OD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3e0843c6-e6b2-52b1-a63a-3c91ce88767f",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2823-3"
+      }
+     ],
+     "text": "potassium"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ff4a2a1-2e4a-57d8-8070-5a59b6ff15fe"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: K 4.8"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.8,
+     "unit": "mmol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:14a3c566-c268-55d1-9dd0-a109d69eac2b",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "98979-8"
+      }
+     ],
+     "text": "egfr"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ff4a2a1-2e4a-57d8-8070-5a59b6ff15fe"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: eGFR 47"
+     }
+    ],
+    "valueQuantity": {
+     "value": 47,
+     "unit": "mL/min/{1.73_m2}",
+     "system": "http://unitsofmeasure.org",
+     "code": "mL/min/{1.73_m2}"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:51c52a77-e076-589b-8bee-507fae198e0c",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29463-7"
+      }
+     ],
+     "text": "weight"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ff4a2a1-2e4a-57d8-8070-5a59b6ff15fe"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: wt 71.6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 71.6,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    }
+   }
+  }
+ ]
+}

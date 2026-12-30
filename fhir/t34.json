@@ -1,0 +1,179 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:b05ceded-2f54-58a3-ad58-2c3700d290c4",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t34"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:30a07d14-0087-520e-9eaa-39db3e41e119",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "235595009",
+       "display": "Gastroesophageal reflux disease"
+      }
+     ],
+     "text": "acid reflux"
+    },
+    "subject": {
+     "reference": "urn:uuid:b05ceded-2f54-58a3-ad58-2c3700d290c4"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: GORD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:07e1dab7-6445-5b51-94b4-d4c18c7aa61a",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9"
+      }
+     ],
+     "text": "blood pressure"
+    },
+    "subject": {
+     "reference": "urn:uuid:b05ceded-2f54-58a3-ad58-2c3700d290c4"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: 150/90"
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 150,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 90,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:426337c0-8ea7-562d-b936-0d39a3e28552",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8867-4"
+      }
+     ],
+     "text": "pulse"
+    },
+    "subject": {
+     "reference": "urn:uuid:b05ceded-2f54-58a3-ad58-2c3700d290c4"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: 88 bpm"
+     }
+    ],
+    "valueQuantity": {
+     "value": 88,
+     "unit": "/min",
+     "system": "http://unitsofmeasure.org",
+     "code": "/min"
+    }
+   }
+  }
+ ]
+}

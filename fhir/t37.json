@@ -1,0 +1,369 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ccff4e00-9ea8-5448-8cd8-fffcddfaf22c",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t37"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a8a5c082-6d69-5365-96b3-7192b21ef200",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "396275006",
+       "display": "Osteoarthritis"
+      }
+     ],
+     "text": "osteoarthritis"
+    },
+    "subject": {
+     "reference": "urn:uuid:ccff4e00-9ea8-5448-8cd8-fffcddfaf22c"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: OA hips"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:71ea48e5-d35d-56fc-9e5b-725b62854705",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "84114007",
+       "display": "Heart failure"
+      }
+     ],
+     "text": "heart failure"
+    },
+    "subject": {
+     "reference": "urn:uuid:ccff4e00-9ea8-5448-8cd8-fffcddfaf22c"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: heart failure"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a82fdb7f-915c-5f46-b8d1-31076d06f5ec",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "49436004",
+       "display": "Atrial fibrillation"
+      }
+     ],
+     "text": "atrial fibrillation"
+    },
+    "subject": {
+     "reference": "urn:uuid:ccff4e00-9ea8-5448-8cd8-fffcddfaf22c"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: AF"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc51c431-9fce-5132-8aab-ffe2b83de324",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387461009"
+      }
+     ],
+     "text": "digoxin"
+    },
+    "subject": {
+     "reference": "urn:uuid:ccff4e00-9ea8-5448-8cd8-fffcddfaf22c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Digoxin 62.5 micrograms OD",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 62.5,
+         "unit": "microgram",
+         "system": "http://unitsofmeasure.org",
+         "code": "ug"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Digoxin 62.5 micrograms OD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8883cfa4-2cec-5006-8596-36de5fb7607f",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8867-4"
+      }
+     ],
+     "text": "pulse"
+    },
+    "subject": {
+     "reference": "urn:uuid:ccff4e00-9ea8-5448-8cd8-fffcddfaf22c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Pulse 48"
+     }
+    ],
+    "valueQuantity": {
+     "value": 48,
+     "unit": "/min",
+     "system": "http://unitsofmeasure.org",
+     "code": "/min"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:92934206-d33f-51d5-8246-940e26a03b51",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9"
+      }
+     ],
+     "text": "blood pressure"
+    },
+    "subject": {
+     "reference": "urn:uuid:ccff4e00-9ea8-5448-8cd8-fffcddfaf22c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: BP 108/60"
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 108,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 60,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b803df26-fd35-5551-838e-59e384008519",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2823-3"
+      }
+     ],
+     "text": "potassium"
+    },
+    "subject": {
+     "reference": "urn:uuid:ccff4e00-9ea8-5448-8cd8-fffcddfaf22c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: K 3.1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.1,
+     "unit": "mmol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/L"
+    }
+   }
+  }
+ ]
+}

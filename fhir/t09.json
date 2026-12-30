@@ -1,0 +1,185 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:2058ffde-597e-5da9-adf1-7b8d38e6f3a0",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t09"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cba14783-0319-5426-b161-51a27f96602c",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "37796009",
+       "display": "Migraine"
+      }
+     ],
+     "text": "migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:2058ffde-597e-5da9-adf1-7b8d38e6f3a0"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: with migraines"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1cdbca7d-d602-5744-9d6d-d114a621b5a9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372512008"
+      }
+     ],
+     "text": "candesartan"
+    },
+    "subject": {
+     "reference": "urn:uuid:2058ffde-597e-5da9-adf1-7b8d38e6f3a0"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "I have started candesartan 4 mg daily",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 4,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: I have started candesartan 4 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b21bacfe-30fd-5bce-93bf-702df0c72413",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9"
+      }
+     ],
+     "text": "blood pressure"
+    },
+    "subject": {
+     "reference": "urn:uuid:2058ffde-597e-5da9-adf1-7b8d38e6f3a0"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Her blood pressure was 118/70"
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 118,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 70,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

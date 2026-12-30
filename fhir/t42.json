@@ -1,0 +1,156 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:02520964-a33d-585e-ba47-e16272a2826c",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t42"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:60236609-d744-5bbd-8f1b-daa0291ff7cd",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "35489007",
+       "display": "Depressive disorder"
+      }
+     ],
+     "text": "depression"
+    },
+    "subject": {
+     "reference": "urn:uuid:02520964-a33d-585e-ba47-e16272a2826c"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Depression"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2f131502-2fb3-576a-8c0e-ea05c4ded6a0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372596005"
+      }
+     ],
+     "text": "citalopram"
+    },
+    "subject": {
+     "reference": "urn:uuid:02520964-a33d-585e-ba47-e16272a2826c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Citalopram 20mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 20,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Citalopram 20mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5268ebd6-1f35-5706-8b1a-34b15779f03c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372726002"
+      }
+     ],
+     "text": "amitriptyline"
+    },
+    "subject": {
+     "reference": "urn:uuid:02520964-a33d-585e-ba47-e16272a2826c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Amitriptyline 10mg at night for sleep",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 10,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Amitriptyline 10mg at night for sleep"
+     }
+    ]
+   }
+  }
+ ]
+}

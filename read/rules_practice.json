@@ -1,0 +1,366 @@
+{
+ "p01": {
+  "items": [
+   {
+    "words": "HTN",
+    "kind": "problem",
+    "name": "high blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "T2DM",
+    "kind": "problem",
+    "name": "type 2 diabetes",
+    "when": "now"
+   },
+   {
+    "words": "no hx of asthma",
+    "kind": "problem",
+    "name": "asthma",
+    "when": "not present"
+   },
+   {
+    "words": "Amlodipine 5mg OD",
+    "kind": "medicine",
+    "name": "amlodipine",
+    "when": "now"
+   },
+   {
+    "words": "metformin 500mg BD",
+    "kind": "medicine",
+    "name": "metformin",
+    "when": "now"
+   },
+   {
+    "words": "BP 148/86",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   },
+   {
+    "words": "HbA1c 58",
+    "kind": "result",
+    "name": "hba1c",
+    "when": "now"
+   },
+   {
+    "words": "Allergic to penicillin",
+    "kind": "allergy",
+    "name": "penicillin",
+    "when": "now"
+   }
+  ]
+ },
+ "p02": {
+  "items": [
+   {
+    "words": "atrial fibrillation",
+    "kind": "problem",
+    "name": "atrial fibrillation",
+    "when": "now"
+   },
+   {
+    "words": "He takes apixaban 5 mg twice a day",
+    "kind": "medicine",
+    "name": "apixaban",
+    "when": "now"
+   },
+   {
+    "words": "bisoprolol 2.5 mg once a day",
+    "kind": "medicine",
+    "name": "bisoprolol",
+    "when": "planned"
+   },
+   {
+    "words": "His father had a stroke at 70",
+    "kind": "problem",
+    "name": "stroke",
+    "when": "family"
+   },
+   {
+    "words": "Pulse today was 84",
+    "kind": "result",
+    "name": "pulse",
+    "when": "past"
+   },
+   {
+    "words": "blood pressure 132/78",
+    "kind": "result",
+    "name": "blood pressure",
+    "when": "now"
+   }
+  ]
+ },
+ "p03": {
+  "items": [
+   {
+    "words": "Day 2 pneumonia",
+    "kind": "problem",
+    "name": "pneumonia",
+    "when": "now"
+   },
+   {
+    "words": "Sats 93% on air",
+    "kind": "result",
+    "name": "oxygen level",
+    "when": "now"
+   },
+   {
+    "words": "temp 38.1",
+    "kind": "result",
+    "name": "temperature",
+    "when": "now"
+   },
+   {
+    "words": "Doxycycline 100mg OD",
+    "kind": "medicine",
+    "name": "doxycycline",
+    "when": "now"
+   },
+   {
+    "words": "Simvastatin stopped while on antibiotics",
+    "kind": "medicine",
+    "name": "simvastatin",
+    "when": "stopped"
+   },
+   {
+    "words": "CRP 112",
+    "kind": "result",
+    "name": "crp",
+    "when": "now"
+   }
+  ]
+ },
+ "p04": {
+  "items": [
+   {
+    "words": "Mum has osteoarthritis in both knees",
+    "kind": "problem",
+    "name": "osteoarthritis",
+    "when": "family"
+   },
+   {
+    "words": "is taking paracetamol 1g four times a day",
+    "kind": "medicine",
+    "name": "paracetamol",
+    "when": "now"
+   },
+   {
+    "words": "She stopped the ibuprofen because of her stomach",
+    "kind": "medicine",
+    "name": "ibuprofen",
+    "when": "stopped"
+   },
+   {
+    "words": "?gout in the big toe",
+    "kind": "problem",
+    "name": "gout",
+    "when": "maybe"
+   }
+  ]
+ },
+ "p05": {
+  "items": [
+   {
+    "words": "Asthma clinic",
+    "kind": "problem",
+    "name": "asthma",
+    "when": "now"
+   },
+   {
+    "words": "Asthma since childhood",
+    "kind": "problem",
+    "name": "asthma",
+    "when": "now"
+   },
+   {
+    "words": "Peak flow 380",
+    "kind": "result",
+    "name": "peak flow",
+    "when": "now"
+   },
+   {
+    "words": "Salbutamol when needed",
+    "kind": "medicine",
+    "name": "salbutamol",
+    "when": "now"
+   },
+   {
+    "words": "Aspirin makes him wheeze",
+    "kind": "allergy",
+    "name": "aspirin",
+    "when": "now"
+   }
+  ]
+ },
+ "p06": {
+  "items": [
+   {
+    "words": "Underactive thyroid",
+    "kind": "problem",
+    "name": "underactive thyroid",
+    "when": "now"
+   },
+   {
+    "words": "TSH 7.2 so levothyroxine goes up from 50 to 75 micrograms each morning",
+    "kind": "medicine",
+    "name": "levothyroxine",
+    "when": "past"
+   },
+   {
+    "words": "TSH 7.2 so levothyroxine goes up from 50 to 75 micrograms each morning",
+    "kind": "result",
+    "name": "tsh",
+    "when": "past"
+   },
+   {
+    "words": "Weight 81 kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   }
+  ]
+ },
+ "p07": {
+  "items": [
+   {
+    "words": "61M heart failure",
+    "kind": "problem",
+    "name": "heart failure",
+    "when": "now"
+   },
+   {
+    "words": "Furosemide 40mg mane",
+    "kind": "medicine",
+    "name": "furosemide",
+    "when": "now"
+   },
+   {
+    "words": "ramipril 5mg OD",
+    "kind": "medicine",
+    "name": "ramipril",
+    "when": "now"
+   },
+   {
+    "words": "K 5.1",
+    "kind": "result",
+    "name": "potassium",
+    "when": "now"
+   },
+   {
+    "words": "Na 136",
+    "kind": "result",
+    "name": "sodium",
+    "when": "now"
+   },
+   {
+    "words": "eGFR 52",
+    "kind": "result",
+    "name": "egfr",
+    "when": "now"
+   },
+   {
+    "words": "Denies chest pain or angina",
+    "kind": "problem",
+    "name": "angina",
+    "when": "not present"
+   }
+  ]
+ },
+ "p08": {
+  "items": [
+   {
+    "words": "Rheumatoid arthritis",
+    "kind": "problem",
+    "name": "rheumatoid arthritis",
+    "when": "now"
+   },
+   {
+    "words": "on methotrexate 15mg once a week",
+    "kind": "medicine",
+    "name": "methotrexate",
+    "when": "planned"
+   },
+   {
+    "words": "folic acid 5mg weekly on a different day",
+    "kind": "medicine",
+    "name": "folic acid",
+    "when": "now"
+   },
+   {
+    "words": "Hb 118",
+    "kind": "result",
+    "name": "haemoglobin",
+    "when": "now"
+   },
+   {
+    "words": "Do not give trimethoprim",
+    "kind": "allergy",
+    "name": "trimethoprim",
+    "when": "now"
+   }
+  ]
+ },
+ "p09": {
+  "items": [
+   {
+    "words": "depression",
+    "kind": "problem",
+    "name": "depression",
+    "when": "now"
+   },
+   {
+    "words": "Started sertraline 50mg daily",
+    "kind": "medicine",
+    "name": "sertraline",
+    "when": "now"
+   },
+   {
+    "words": "Citalopram did not suit her last year",
+    "kind": "medicine",
+    "name": "citalopram",
+    "when": "not present"
+   },
+   {
+    "words": "Not anxious",
+    "kind": "problem",
+    "name": "anxiety",
+    "when": "not present"
+   }
+  ]
+ },
+ "p10": {
+  "items": [
+   {
+    "words": "Cellulitis left leg",
+    "kind": "problem",
+    "name": "cellulitis",
+    "when": "now"
+   },
+   {
+    "words": "Flucloxacillin 500mg QDS 7 days",
+    "kind": "medicine",
+    "name": "flucloxacillin",
+    "when": "now"
+   },
+   {
+    "words": "atorvastatin 20mg nocte",
+    "kind": "medicine",
+    "name": "atorvastatin",
+    "when": "now"
+   },
+   {
+    "words": "DVT ruled out on scan",
+    "kind": "problem",
+    "name": "deep vein thrombosis",
+    "when": "maybe"
+   },
+   {
+    "words": "Wt 92.5kg",
+    "kind": "result",
+    "name": "weight",
+    "when": "now"
+   }
+  ]
+ }
+}

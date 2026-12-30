@@ -1,0 +1,248 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:b6b442d2-d5cd-52c2-a5d7-7f802cb51c15",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t33"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c53aa934-9576-59e7-88e9-b6c4d00f4dfb",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "90560007",
+       "display": "Gout"
+      }
+     ],
+     "text": "gout"
+    },
+    "subject": {
+     "reference": "urn:uuid:b6b442d2-d5cd-52c2-a5d7-7f802cb51c15"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Gout"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:98383db3-9581-52fb-84ff-8943eb482409",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387135004"
+      }
+     ],
+     "text": "allopurinol"
+    },
+    "subject": {
+     "reference": "urn:uuid:b6b442d2-d5cd-52c2-a5d7-7f802cb51c15"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Allopurinol 300mg OD",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 300,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Allopurinol 300mg OD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42935e82-1c23-5cf1-9d4a-c009bb9b699a",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "14933-6"
+      }
+     ],
+     "text": "urate"
+    },
+    "subject": {
+     "reference": "urn:uuid:b6b442d2-d5cd-52c2-a5d7-7f802cb51c15"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Urate 298"
+     }
+    ],
+    "valueQuantity": {
+     "value": 298,
+     "unit": "umol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "umol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a863255d-acaf-5c7c-95d4-363be058b0b2",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "59621000",
+       "display": "Essential hypertension"
+      }
+     ],
+     "text": "high blood pressure"
+    },
+    "subject": {
+     "reference": "urn:uuid:b6b442d2-d5cd-52c2-a5d7-7f802cb51c15"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Hypertension"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a1de5b87-184a-59e0-875d-fc9e52c5a957",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "373567002"
+      }
+     ],
+     "text": "losartan"
+    },
+    "subject": {
+     "reference": "urn:uuid:b6b442d2-d5cd-52c2-a5d7-7f802cb51c15"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "losartan 100mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 100,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: losartan 100mg"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:cd614f23-b3f6-5ba0-a8a7-e052ba9ac0b0",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t24"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f7048367-514d-59c9-9f06-b550b420d697",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40930008",
+       "display": "Hypothyroidism"
+      }
+     ],
+     "text": "underactive thyroid"
+    },
+    "subject": {
+     "reference": "urn:uuid:cd614f23-b3f6-5ba0-a8a7-e052ba9ac0b0"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Hypothyroid"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:955d9a8c-c387-5b98-83df-feb3492e0678",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "710809001"
+      }
+     ],
+     "text": "levothyroxine"
+    },
+    "subject": {
+     "reference": "urn:uuid:cd614f23-b3f6-5ba0-a8a7-e052ba9ac0b0"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "levothyroxine 125mcg OD",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 125,
+         "unit": "microgram",
+         "system": "http://unitsofmeasure.org",
+         "code": "ug"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: levothyroxine 125mcg OD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:722af0f1-f20d-572e-96ca-69989759e8b0",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3016-3"
+      }
+     ],
+     "text": "tsh"
+    },
+    "subject": {
+     "reference": "urn:uuid:cd614f23-b3f6-5ba0-a8a7-e052ba9ac0b0"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: TSH 0.1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.1,
+     "unit": "m[IU]/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "m[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:08861d5c-d41a-534c-a6b5-6fe98706c20a",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8867-4"
+      }
+     ],
+     "text": "pulse"
+    },
+    "subject": {
+     "reference": "urn:uuid:cd614f23-b3f6-5ba0-a8a7-e052ba9ac0b0"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Pulse 92"
+     }
+    ],
+    "valueQuantity": {
+     "value": 92,
+     "unit": "/min",
+     "system": "http://unitsofmeasure.org",
+     "code": "/min"
+    }
+   }
+  }
+ ]
+}

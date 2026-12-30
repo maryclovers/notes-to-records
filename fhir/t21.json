@@ -1,0 +1,167 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:0360eedd-d1a6-59dc-b890-0b194487cd76",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t21"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d3cc04f-4d36-5ce2-89ed-8003fe523d8c",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44054006",
+       "display": "Type 2 diabetes mellitus"
+      }
+     ],
+     "text": "type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:0360eedd-d1a6-59dc-b890-0b194487cd76"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: T2DM"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:65d7570c-be93-545a-87c0-d6d2dd424156",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "128045006",
+       "display": "Cellulitis"
+      }
+     ],
+     "text": "cellulitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:0360eedd-d1a6-59dc-b890-0b194487cd76"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: surrounding cellulitis"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1efced75-7dc8-5f8c-9c72-57739cf284e6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387544009"
+      }
+     ],
+     "text": "flucloxacillin"
+    },
+    "subject": {
+     "reference": "urn:uuid:0360eedd-d1a6-59dc-b890-0b194487cd76"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Fluclox 1g QDS",
+      "timing": {
+       "repeat": {
+        "frequency": 4,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1000,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Fluclox 1g QDS"
+     }
+    ]
+   }
+  }
+ ]
+}

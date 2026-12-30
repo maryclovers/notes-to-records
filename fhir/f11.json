@@ -1,0 +1,245 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:28eea4f7-8bcf-5d81-bfef-4dfdb8daec63",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient f11"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9bdbc228-281d-5efa-a4bc-6a0e97fea2f9",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "90560007",
+       "display": "Gout"
+      }
+     ],
+     "text": "gout"
+    },
+    "subject": {
+     "reference": "urn:uuid:28eea4f7-8bcf-5d81-bfef-4dfdb8daec63"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Gout flare L ankle"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:316f44e7-e503-5dff-a891-c00e7f65361d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372588000"
+      }
+     ],
+     "text": "naproxen"
+    },
+    "subject": {
+     "reference": "urn:uuid:28eea4f7-8bcf-5d81-bfef-4dfdb8daec63"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Naproxen 250mg TDS",
+      "timing": {
+       "repeat": {
+        "frequency": 3,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 250,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Naproxen 250mg TDS"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d2dffaa6-e10c-5a5a-8d1c-dc357f76d5de",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "386888004"
+      }
+     ],
+     "text": "lansoprazole"
+    },
+    "subject": {
+     "reference": "urn:uuid:28eea4f7-8bcf-5d81-bfef-4dfdb8daec63"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "lansoprazole 15mg OD",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 15,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: lansoprazole 15mg OD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d11455b4-d928-5559-aba9-001c6c37e0da",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "14933-6"
+      }
+     ],
+     "text": "urate"
+    },
+    "subject": {
+     "reference": "urn:uuid:28eea4f7-8bcf-5d81-bfef-4dfdb8daec63"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Urate 468"
+     }
+    ],
+    "valueQuantity": {
+     "value": 468,
+     "unit": "umol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "umol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:125df9e3-4cb1-58b3-91a3-40385c32dea8",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "98979-8"
+      }
+     ],
+     "text": "egfr"
+    },
+    "subject": {
+     "reference": "urn:uuid:28eea4f7-8bcf-5d81-bfef-4dfdb8daec63"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: eGFR 69"
+     }
+    ],
+    "valueQuantity": {
+     "value": 69,
+     "unit": "mL/min/{1.73_m2}",
+     "system": "http://unitsofmeasure.org",
+     "code": "mL/min/{1.73_m2}"
+    }
+   }
+  }
+ ]
+}

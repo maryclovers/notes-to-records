@@ -1,0 +1,430 @@
+{
+ "p01": {
+  "items": [
+   {
+    "words": "HTN",
+    "kind": "problem",
+    "when": "now",
+    "name": "hypertension"
+   },
+   {
+    "words": "and T2DM",
+    "kind": "problem",
+    "when": "now",
+    "name": "type 2 diabetes"
+   },
+   {
+    "words": "no hx of asthma",
+    "kind": "problem",
+    "when": "not present",
+    "name": "asthma"
+   },
+   {
+    "words": "Amlodipine 5mg OD",
+    "kind": "medicine",
+    "when": "now",
+    "name": "amlodipine"
+   },
+   {
+    "words": "metformin 500mg BD",
+    "kind": "medicine",
+    "when": "now",
+    "name": "metformin"
+   },
+   {
+    "words": "BP 148/86",
+    "kind": "result",
+    "when": "now",
+    "name": "blood pressure"
+   },
+   {
+    "words": "HbA1c 58",
+    "kind": "result",
+    "when": "now",
+    "name": "HbA1c"
+   },
+   {
+    "words": "Allergic to penicillin",
+    "kind": "allergy",
+    "when": "now",
+    "name": "penicillin"
+   },
+   {
+    "words": "came out",
+    "kind": "result",
+    "when": "now",
+    "name": "rash (from penicillin allergy) (note that"
+   }
+  ],
+  "seconds": 44.0
+ },
+ "p02": {
+  "items": [
+   {
+    "words": "with atrial fibrillation",
+    "kind": "problem",
+    "when": "now",
+    "name": "atrial fibrillation"
+   },
+   {
+    "words": "He takes apixaban 5 mg twice a day",
+    "kind": "medicine",
+    "when": "now",
+    "name": "apixaban"
+   },
+   {
+    "words": "and bisoprolol 2.5 mg once a day",
+    "kind": "medicine",
+    "when": "now",
+    "name": "bisoprolol"
+   },
+   {
+    "words": "His father had a stroke at 70",
+    "kind": "problem",
+    "when": "family",
+    "name": "stroke"
+   },
+   {
+    "words": "Pulse today was 84",
+    "kind": "result",
+    "when": "now",
+    "name": "pulse"
+   },
+   {
+    "words": "and blood pressure 132/78",
+    "kind": "result",
+    "when": "now",
+    "name": "blood pressure"
+   },
+   {
+    "words": "No known drug allergies",
+    "kind": "allergy",
+    "when": "now",
+    "name": "no known drug allergies (implied) or not"
+   }
+  ],
+  "seconds": 21.7
+ },
+ "p03": {
+  "items": [
+   {
+    "words": "Day 2 pneumonia",
+    "kind": "problem",
+    "when": "now",
+    "name": "pneumonia"
+   },
+   {
+    "words": "Sats 93%",
+    "kind": "result",
+    "when": "now",
+    "name": "oxygen saturation"
+   },
+   {
+    "words": "temp 38.1",
+    "kind": "result",
+    "when": "now",
+    "name": "temperature"
+   },
+   {
+    "words": "Doxycycline 100mg OD",
+    "kind": "medicine",
+    "when": "now",
+    "name": "doxycycline"
+   },
+   {
+    "words": "Simvastatin stopped while",
+    "kind": "medicine",
+    "when": "stopped",
+    "name": "simvastatin"
+   },
+   {
+    "words": "CRP 112",
+    "kind": "result",
+    "when": "now",
+    "name": "C-reactive protein"
+   },
+   {
+    "words": "was 180",
+    "kind": "result",
+    "when": "past",
+    "name": "C-reactive protein"
+   }
+  ],
+  "seconds": 21.4
+ },
+ "p04": {
+  "items": [
+   {
+    "words": "Mum has osteoarthritis",
+    "kind": "problem",
+    "when": "now",
+    "name": "osteoarthritis"
+   },
+   {
+    "words": "and is taking paracetamol 1g four times a day",
+    "kind": "medicine",
+    "when": "now",
+    "name": "paracetamol"
+   },
+   {
+    "words": "She stopped the ibuprofen because of her stomach",
+    "kind": "medicine",
+    "when": "stopped",
+    "name": "ibuprofen"
+   },
+   {
+    "words": "?gout",
+    "kind": "problem",
+    "when": "maybe",
+    "name": "gout"
+   }
+  ],
+  "seconds": 16.0
+ },
+ "p05": {
+  "items": [
+   {
+    "words": "Asthma since childhood",
+    "kind": "problem",
+    "when": "past",
+    "name": "asthma"
+   },
+   {
+    "words": "Peak flow 380",
+    "kind": "result",
+    "when": "now",
+    "name": "peak flow"
+   },
+   {
+    "words": "best 420",
+    "kind": "result",
+    "when": "now",
+    "name": "peak flow"
+   },
+   {
+    "words": "Salbutamol when needed",
+    "kind": "medicine",
+    "when": "planned",
+    "name": "salbutamol"
+   },
+   {
+    "words": "using it twice a week",
+    "kind": "medicine",
+    "when": "now",
+    "name": "salbutamol"
+   },
+   {
+    "words": "No nasal polyps",
+    "kind": "problem",
+    "when": "not present",
+    "name": "nasal polyps"
+   },
+   {
+    "words": "Aspirin makes him wheeze",
+    "kind": "problem",
+    "when": "maybe",
+    "name": "aspirin"
+   }
+  ],
+  "seconds": 20.3
+ },
+ "p06": {
+  "items": [
+   {
+    "words": "Underactive thyroid",
+    "kind": "problem",
+    "when": "now",
+    "name": "hypothyroidism"
+   },
+   {
+    "words": "TSH 7.2",
+    "kind": "result",
+    "when": "now",
+    "name": "TSH"
+   },
+   {
+    "words": "so levothyroxine goes up from 50 to 75 micrograms each morning",
+    "kind": "medicine",
+    "when": "planned",
+    "name": "levothyroxine"
+   },
+   {
+    "words": "Weight 81 kg",
+    "kind": "result",
+    "when": "now",
+    "name": "weight"
+   },
+   {
+    "words": "Sister has coeliac disease",
+    "kind": "problem",
+    "when": "family",
+    "name": "coeliac disease.ATED.ATED.ATED.ATED.ATED."
+   }
+  ],
+  "seconds": 14.4
+ },
+ "p07": {
+  "items": [
+   {
+    "words": "61M heart failure",
+    "kind": "problem",
+    "when": "now",
+    "name": "heart failure"
+   },
+   {
+    "words": "breathless",
+    "kind": "problem",
+    "when": "now",
+    "name": "dyspnea"
+   },
+   {
+    "words": "Furosemide 40mg mane",
+    "kind": "medicine",
+    "when": "now",
+    "name": "furosemide"
+   },
+   {
+    "words": "ramipril 5mg OD",
+    "kind": "medicine",
+    "when": "now",
+    "name": "ramipril"
+   },
+   {
+    "words": "K 5.1",
+    "kind": "result",
+    "when": "now",
+    "name": "potassium"
+   },
+   {
+    "words": "Na 136",
+    "kind": "result",
+    "when": "now",
+    "name": "sodium"
+   },
+   {
+    "words": "eGFR 52",
+    "kind": "result",
+    "when": "now",
+    "name": "estimated glomerular filtration rate"
+   },
+   {
+    "words": "Denies chest pain or angina",
+    "kind": "problem",
+    "when": "not present",
+    "name": "chest pain"
+   }
+  ],
+  "seconds": 18.9
+ },
+ "p08": {
+  "items": [
+   {
+    "words": "Rheumatoid arthritis",
+    "kind": "problem",
+    "when": "now",
+    "name": "rheumatoid arthritis"
+   },
+   {
+    "words": "on methotrexate 15mg once a week",
+    "kind": "medicine",
+    "when": "now",
+    "name": "methotrexate"
+   },
+   {
+    "words": "with folic acid 5mg weekly",
+    "kind": "medicine",
+    "when": "now",
+    "name": "folic acid"
+   },
+   {
+    "words": "Hb 118",
+    "kind": "result",
+    "when": "now",
+    "name": "hemoglobin"
+   },
+   {
+    "words": "Do not give trimethoprim",
+    "kind": "medicine",
+    "when": "maybe",
+    "name": "trimethoprim"
+   },
+   {
+    "words": "previous reaction",
+    "kind": "allergy",
+    "when": "past",
+    "name": "trimethoprim. (Note that the instruction"
+   }
+  ],
+  "seconds": 16.9
+ },
+ "p09": {
+  "items": [
+   {
+    "words": "Low mood for 3 months",
+    "kind": "problem",
+    "when": "now",
+    "name": "low mood"
+   },
+   {
+    "words": "depression",
+    "kind": "problem",
+    "when": "now",
+    "name": "depression"
+   },
+   {
+    "words": "Started sertraline 50mg daily",
+    "kind": "medicine",
+    "when": "now",
+    "name": "sertraline"
+   },
+   {
+    "words": "Citalopram did not suit her last year",
+    "kind": "medicine",
+    "when": "past",
+    "name": "citalopram"
+   }
+  ],
+  "seconds": 11.3
+ },
+ "p10": {
+  "items": [
+   {
+    "words": "Cellulitis left leg",
+    "kind": "problem",
+    "when": "now",
+    "name": "cellulitis"
+   },
+   {
+    "words": "Flucloxacillin 500mg QDS 7 days",
+    "kind": "medicine",
+    "when": "now",
+    "name": "flucloxacillin"
+   },
+   {
+    "words": "atorvastatin 20mg nocte",
+    "kind": "medicine",
+    "when": "now",
+    "name": "atorvastatin"
+   },
+   {
+    "words": "DVT ruled out",
+    "kind": "result",
+    "when": "now",
+    "name": "DVT"
+   },
+   {
+    "words": "on scan",
+    "kind": "result",
+    "when": "now",
+    "name": "DVT"
+   },
+   {
+    "words": "Wt 92.5kg",
+    "kind": "result",
+    "when": "now",
+    "name": "weight. (Note that this is a weight in kg"
+   }
+  ],
+  "seconds": 18.2
+ }
+}

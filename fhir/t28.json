@@ -1,0 +1,150 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ea5286ce-60a2-54e9-adfa-5d5d11cd2797",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t28"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7c2218ac-3c62-5120-b613-5e6a817daf48",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "194828000",
+       "display": "Angina pectoris"
+      }
+     ],
+     "text": "angina"
+    },
+    "subject": {
+     "reference": "urn:uuid:ea5286ce-60a2-54e9-adfa-5d5d11cd2797"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Angina"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:73626ede-09f1-51ac-a488-c59533e5f690",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387458008"
+      }
+     ],
+     "text": "aspirin"
+    },
+    "subject": {
+     "reference": "urn:uuid:ea5286ce-60a2-54e9-adfa-5d5d11cd2797"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "aspirin 75mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 75,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: aspirin 75mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1626b6cb-296f-50b5-85b4-3c225462fd4d",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8867-4"
+      }
+     ],
+     "text": "pulse"
+    },
+    "subject": {
+     "reference": "urn:uuid:ea5286ce-60a2-54e9-adfa-5d5d11cd2797"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: HR 52"
+     }
+    ],
+    "valueQuantity": {
+     "value": 52,
+     "unit": "/min",
+     "system": "http://unitsofmeasure.org",
+     "code": "/min"
+    }
+   }
+  }
+ ]
+}

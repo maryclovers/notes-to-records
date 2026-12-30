@@ -1,0 +1,163 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:dd3fb3f3-f244-57cf-9065-fa7b9a72fc3e",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t23"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:561f00c1-8d70-51e6-8c36-bce453fd631f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387584000"
+      }
+     ],
+     "text": "simvastatin"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd3fb3f3-f244-57cf-9065-fa7b9a72fc3e"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Simvastatin 40mg nocte",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 40,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Simvastatin 40mg nocte"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:edb5a2a8-1961-5b33-86f2-5227d401eb77",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387487009"
+      }
+     ],
+     "text": "clarithromycin"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd3fb3f3-f244-57cf-9065-fa7b9a72fc3e"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "clarithromycin 500mg BD from the walk-in centre",
+      "timing": {
+       "repeat": {
+        "frequency": 2,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 500,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: clarithromycin 500mg BD from the walk-in centre"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5b72838c-e67c-5b49-98dc-789854a3bbc8",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "13644009",
+       "display": "Hypercholesterolemia"
+      }
+     ],
+     "text": "high cholesterol"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd3fb3f3-f244-57cf-9065-fa7b9a72fc3e"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: High cholesterol"
+     }
+    ]
+   }
+  }
+ ]
+}

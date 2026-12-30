@@ -1,0 +1,286 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:115c36e2-00b6-53cb-b359-35a577e6cf23",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient f06"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dd8f4895-ed9d-5663-95ad-c6e371f168d4",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44054006",
+       "display": "Type 2 diabetes mellitus"
+      }
+     ],
+     "text": "type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:115c36e2-00b6-53cb-b359-35a577e6cf23"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Type 2 diabetes"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4ac50d08-d337-59c4-b412-5e1aaeef2ee9",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "59261-8"
+      }
+     ],
+     "text": "hba1c"
+    },
+    "subject": {
+     "reference": "urn:uuid:115c36e2-00b6-53cb-b359-35a577e6cf23"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: HbA1c 53"
+     }
+    ],
+    "valueQuantity": {
+     "value": 53,
+     "unit": "mmol/mol",
+     "system": "http://unitsofmeasure.org",
+     "code": "mmol/mol"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:02e5a29b-5fc7-54cb-a35f-0f6e2c9b8aba",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372567009"
+      }
+     ],
+     "text": "metformin"
+    },
+    "subject": {
+     "reference": "urn:uuid:115c36e2-00b6-53cb-b359-35a577e6cf23"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Metformin 500mg TDS",
+      "timing": {
+       "repeat": {
+        "frequency": 3,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 500,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Metformin 500mg TDS"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e2c7ad6-22cd-50d4-823a-5339035aaed4",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "703674001"
+      }
+     ],
+     "text": "dapagliflozin"
+    },
+    "subject": {
+     "reference": "urn:uuid:115c36e2-00b6-53cb-b359-35a577e6cf23"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "dapagliflozin 10mg OD",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 10,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: dapagliflozin 10mg OD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:24015edb-336e-550d-8363-0e93bd3f6eee",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29463-7"
+      }
+     ],
+     "text": "weight"
+    },
+    "subject": {
+     "reference": "urn:uuid:115c36e2-00b6-53cb-b359-35a577e6cf23"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: 97.3 kg"
+     }
+    ],
+    "valueQuantity": {
+     "value": 97.3,
+     "unit": "kg",
+     "system": "http://unitsofmeasure.org",
+     "code": "kg"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1cebadb0-a4a1-54fc-9e8c-7aa0366e8898",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "98979-8"
+      }
+     ],
+     "text": "egfr"
+    },
+    "subject": {
+     "reference": "urn:uuid:115c36e2-00b6-53cb-b359-35a577e6cf23"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: eGFR 74"
+     }
+    ],
+    "valueQuantity": {
+     "value": 74,
+     "unit": "mL/min/{1.73_m2}",
+     "system": "http://unitsofmeasure.org",
+     "code": "mL/min/{1.73_m2}"
+    }
+   }
+  }
+ ]
+}

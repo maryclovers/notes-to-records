@@ -1,0 +1,20 @@
+# p01
+72F, seen for review. {C htn|HTN} and {C t2dm|T2DM}, no hx of {X neg|asthma}. {M amlodipine;5 mg;1/d|Amlodipine 5mg OD}, {M metformin;500 mg;2/d|metformin 500mg BD}. {O bp;148/86|BP 148/86}, {O hba1c;58|HbA1c 58}. Allergic to {A penicillin|penicillin}, came out in a rash.
+# p02
+Dear Dr Hall, thank you for seeing this 64 year old man with {C af|atrial fibrillation}. He takes {M apixaban;5 mg;2/d|apixaban 5 mg twice a day} and {M bisoprolol;2.5 mg;1/d|bisoprolol 2.5 mg once a day}. His {X family|father had a stroke} at 70. Pulse today was {O hr;84|84} and {O bp;132/78|blood pressure 132/78}. No known drug allergies.
+# p03
+Ward round. Day 2 {C pneumonia|pneumonia}. Sats {O spo2;93|93%} on air, temp {O temp;38.1|38.1}. {M doxycycline;100 mg;1/d|Doxycycline 100mg OD}. {X stopped|Simvastatin stopped} while on antibiotics. {O crp;112|CRP 112}, {X old|was 180 on admission}.
+# p04
+Phone call from daughter. Mum has {C oa|osteoarthritis} in both knees and is taking {M paracetamol;1000 mg;4/d|paracetamol 1g four times a day}. {X stopped|She stopped the ibuprofen} because of her stomach. ?{X query|gout} in the big toe, will bring her in.
+# p05
+Asthma clinic. {C asthma|Asthma} since childhood. {O pef;380|Peak flow 380}, best 420. {M salbutamol;;prn|Salbutamol when needed}, using it twice a week. No nasal polyps. {A aspirin|Aspirin makes him wheeze}, avoid.
+# p06
+{C hypothyroid|Underactive thyroid}. {O tsh;7.2|TSH 7.2} so levothyroxine goes up {X old|from 50} {M levothyroxine;75 ug;1/d|to 75 micrograms each morning}. Weight {O wt;81|81 kg}. Sister has {X family|coeliac disease}.
+# p07
+61M {C hf|heart failure}, breathless on stairs. {M furosemide;40 mg;1/d|Furosemide 40mg mane}, {M ramipril;5 mg;1/d|ramipril 5mg OD}. {O k;5.1|K 5.1}, {O na;136|Na 136}, {O egfr;52|eGFR 52}. Denies {X neg|chest pain or angina}.
+# p08
+{C ra|Rheumatoid arthritis}, on {M methotrexate;15 mg;1/wk|methotrexate 15mg once a week} with {M folic acid;5 mg;1/wk|folic acid 5mg weekly} on a different day. {O hb;118|Hb 118}. {A trimethoprim|Do not give trimethoprim, previous reaction}.
+# p09
+Low mood for 3 months, {C depression|depression}. Started {M sertraline;50 mg;1/d|sertraline 50mg daily}. {X stopped|Citalopram did not suit her last year}. {X neg|Not anxious}. Review 2 weeks.
+# p10
+Discharge. {C cellulitis|Cellulitis} left leg. {M flucloxacillin;500 mg;4/d|Flucloxacillin 500mg QDS} 7 days. Usual meds unchanged, {M atorvastatin;20 mg;1/d|atorvastatin 20mg nocte}. {X query|DVT ruled out} on scan. {O wt;92.5|Wt 92.5kg}.

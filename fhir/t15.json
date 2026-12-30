@@ -1,0 +1,295 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:04cba1b7-6133-5e02-a1af-b708dd1d4ff1",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t15"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:510c9663-bc7a-5bd7-8962-c5eee7b2e58d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387458008"
+      }
+     ],
+     "text": "aspirin"
+    },
+    "subject": {
+     "reference": "urn:uuid:04cba1b7-6133-5e02-a1af-b708dd1d4ff1"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "He now takes aspirin 75 mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 75,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: He now takes aspirin 75 mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2385101f-16db-5b56-aa16-ce74e2f8cfae",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "386952008"
+      }
+     ],
+     "text": "clopidogrel"
+    },
+    "subject": {
+     "reference": "urn:uuid:04cba1b7-6133-5e02-a1af-b708dd1d4ff1"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "clopidogrel 75 mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 75,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: clopidogrel 75 mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1da7864e-5ae1-5de2-9dbd-97bd017e9504",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "373444002"
+      }
+     ],
+     "text": "atorvastatin"
+    },
+    "subject": {
+     "reference": "urn:uuid:04cba1b7-6133-5e02-a1af-b708dd1d4ff1"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "atorvastatin 80 mg at night",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 80,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: atorvastatin 80 mg at night"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7d655c30-2044-58b9-88c8-ccb590ceebe6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "386868003"
+      }
+     ],
+     "text": "bisoprolol"
+    },
+    "subject": {
+     "reference": "urn:uuid:04cba1b7-6133-5e02-a1af-b708dd1d4ff1"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "and bisoprolol 1.25 mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 1.25,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: and bisoprolol 1.25 mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1e6d30e4-2ba5-5a0d-8204-b7ce2eaa06d9",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9"
+      }
+     ],
+     "text": "blood pressure"
+    },
+    "subject": {
+     "reference": "urn:uuid:04cba1b7-6133-5e02-a1af-b708dd1d4ff1"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: BP 126/74"
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 126,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 74,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:89aad146-2396-59f2-bdd6-399f4454eac0",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8867-4"
+      }
+     ],
+     "text": "pulse"
+    },
+    "subject": {
+     "reference": "urn:uuid:04cba1b7-6133-5e02-a1af-b708dd1d4ff1"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: pulse 58"
+     }
+    ],
+    "valueQuantity": {
+     "value": 58,
+     "unit": "/min",
+     "system": "http://unitsofmeasure.org",
+     "code": "/min"
+    }
+   }
+  }
+ ]
+}

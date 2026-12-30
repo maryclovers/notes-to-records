@@ -1,0 +1,157 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:51377b29-663f-58fe-8149-3635210ceec5",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t14"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ed4214c0-2dea-587c-bcf4-e91db61f86d4",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "87522002",
+       "display": "Iron deficiency anemia"
+      }
+     ],
+     "text": "iron deficiency anaemia"
+    },
+    "subject": {
+     "reference": "urn:uuid:51377b29-663f-58fe-8149-3635210ceec5"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Iron deficiency anaemia"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c2fbf0e-1363-5e68-be10-b1f6294fd7a1",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7"
+      }
+     ],
+     "text": "haemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:51377b29-663f-58fe-8149-3635210ceec5"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: haemoglobin 86"
+     }
+    ],
+    "valueQuantity": {
+     "value": 86,
+     "unit": "g/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e861ed60-a553-5ee8-816a-0f3c4d5882c8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387402000"
+      }
+     ],
+     "text": "ferrous sulfate"
+    },
+    "subject": {
+     "reference": "urn:uuid:51377b29-663f-58fe-8149-3635210ceec5"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Ferrous sulfate 200mg once daily",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 200,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Ferrous sulfate 200mg once daily"
+     }
+    ]
+   }
+  }
+ ]
+}

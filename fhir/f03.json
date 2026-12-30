@@ -1,0 +1,285 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c92bc09e-bfe0-50bf-9b3e-0341f8fc2e6a",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient f03"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9cde380f-e76d-5905-a174-b19d876ef298",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "128045006",
+       "display": "Cellulitis"
+      }
+     ],
+     "text": "cellulitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:c92bc09e-bfe0-50bf-9b3e-0341f8fc2e6a"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Cellulitis R arm"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84fb2a60-a51f-5172-83db-441835fc4c95",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "764146007"
+      }
+     ],
+     "text": "penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:c92bc09e-bfe0-50bf-9b3e-0341f8fc2e6a"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Penicillin allergy"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c9cee2ca-a94c-56dc-b3f7-92bc3b86b87c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387487009"
+      }
+     ],
+     "text": "clarithromycin"
+    },
+    "subject": {
+     "reference": "urn:uuid:c92bc09e-bfe0-50bf-9b3e-0341f8fc2e6a"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Clarithromycin 500mg BD",
+      "timing": {
+       "repeat": {
+        "frequency": 2,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 500,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Clarithromycin 500mg BD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f74f486f-365d-5eb7-8e50-51be40682245",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387584000"
+      }
+     ],
+     "text": "simvastatin"
+    },
+    "subject": {
+     "reference": "urn:uuid:c92bc09e-bfe0-50bf-9b3e-0341f8fc2e6a"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Simvastatin 20mg nocte",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 20,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Simvastatin 20mg nocte"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c4f16997-e479-5c9d-934b-1e5139f54cc2",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8310-5"
+      }
+     ],
+     "text": "temperature"
+    },
+    "subject": {
+     "reference": "urn:uuid:c92bc09e-bfe0-50bf-9b3e-0341f8fc2e6a"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Temp 38.3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 38.3,
+     "unit": "Cel",
+     "system": "http://unitsofmeasure.org",
+     "code": "Cel"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:abfc6052-893d-553a-839d-2a2abff369af",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1988-5"
+      }
+     ],
+     "text": "crp"
+    },
+    "subject": {
+     "reference": "urn:uuid:c92bc09e-bfe0-50bf-9b3e-0341f8fc2e6a"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: CRP 96"
+     }
+    ],
+    "valueQuantity": {
+     "value": 96,
+     "unit": "mg/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/L"
+    }
+   }
+  }
+ ]
+}

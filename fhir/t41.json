@@ -1,0 +1,340 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:3c7ee8bf-0864-56b9-917d-fb081cfbe325",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t41"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ff986307-7b1c-5683-8226-119d416acf74",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "59621000",
+       "display": "Essential hypertension"
+      }
+     ],
+     "text": "high blood pressure"
+    },
+    "subject": {
+     "reference": "urn:uuid:3c7ee8bf-0864-56b9-917d-fb081cfbe325"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: HTN"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:758a0996-6174-5d1a-b377-5308f5d0ccec",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "386864001"
+      }
+     ],
+     "text": "amlodipine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3c7ee8bf-0864-56b9-917d-fb081cfbe325"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Amlodipine 5mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 5,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Amlodipine 5mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d15dbffc-1cc0-5b41-8582-4f37cbb6ea67",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387584000"
+      }
+     ],
+     "text": "simvastatin"
+    },
+    "subject": {
+     "reference": "urn:uuid:3c7ee8bf-0864-56b9-917d-fb081cfbe325"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "simva 20mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 20,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: simva 20mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:78490ac9-0783-5150-8565-06164358bea8",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "85354-9"
+      }
+     ],
+     "text": "blood pressure"
+    },
+    "subject": {
+     "reference": "urn:uuid:3c7ee8bf-0864-56b9-917d-fb081cfbe325"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: 136/84"
+     }
+    ],
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8480-6"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 136,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8462-4"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 84,
+       "unit": "mm[Hg]",
+       "system": "http://unitsofmeasure.org",
+       "code": "mm[Hg]"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4591f513-5d7a-54de-8b11-24bd37d60ed3",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7"
+      }
+     ],
+     "text": "haemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:3c7ee8bf-0864-56b9-917d-fb081cfbe325"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Hb 142"
+     }
+    ],
+    "valueQuantity": {
+     "value": 142,
+     "unit": "g/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b5f1704-b7e5-5bc1-8c5e-dc4ae48e3bb4",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "14682-9"
+      }
+     ],
+     "text": "creatinine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3c7ee8bf-0864-56b9-917d-fb081cfbe325"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: creatinine 79"
+     }
+    ],
+    "valueQuantity": {
+     "value": 79,
+     "unit": "umol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "umol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:517cc6d1-1ea3-526d-9a3c-c484476f1fb7",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "111088007"
+      }
+     ],
+     "text": "latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:3c7ee8bf-0864-56b9-917d-fb081cfbe325"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Latex allergy"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f628d080-f091-5ba4-956e-578d43dc506c",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t11"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6a19e70e-db20-5f28-a8a7-a03caffa0ee9",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "68566005",
+       "display": "Urinary tract infectious disease"
+      }
+     ],
+     "text": "urinary tract infection"
+    },
+    "subject": {
+     "reference": "urn:uuid:f628d080-f091-5ba4-956e-578d43dc506c"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: UTI"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c85ce6fb-5e8b-5ece-8496-2279e8031f66",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8310-5"
+      }
+     ],
+     "text": "temperature"
+    },
+    "subject": {
+     "reference": "urn:uuid:f628d080-f091-5ba4-956e-578d43dc506c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Temp 37.9"
+     }
+    ],
+    "valueQuantity": {
+     "value": 37.9,
+     "unit": "Cel",
+     "system": "http://unitsofmeasure.org",
+     "code": "Cel"
+    }
+   }
+  }
+ ]
+}

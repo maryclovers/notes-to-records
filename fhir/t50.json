@@ -1,0 +1,194 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:bb4439df-8119-5f3b-bf8d-3ac25892e949",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t50"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bc9d80d7-ade1-50a9-b6e7-8e519804bebf",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387381009"
+      }
+     ],
+     "text": "methotrexate"
+    },
+    "subject": {
+     "reference": "urn:uuid:bb4439df-8119-5f3b-bf8d-3ac25892e949"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Methotrexate 7.5mg once a week",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "wk"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 7.5,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Methotrexate 7.5mg once a week"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4ad99e75-1437-5f9a-b14b-ea0722047a58",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "63718003"
+      }
+     ],
+     "text": "folic acid"
+    },
+    "subject": {
+     "reference": "urn:uuid:bb4439df-8119-5f3b-bf8d-3ac25892e949"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "folic acid 5mg once a week",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "wk"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 5,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: folic acid 5mg once a week"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:298a0261-2517-586f-a22a-02ee5174b33c",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "14682-9"
+      }
+     ],
+     "text": "creatinine"
+    },
+    "subject": {
+     "reference": "urn:uuid:bb4439df-8119-5f3b-bf8d-3ac25892e949"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Creat 91"
+     }
+    ],
+    "valueQuantity": {
+     "value": 91,
+     "unit": "umol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "umol/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:48cfbbff-2e83-537b-a290-4a9ee4e6992e",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7"
+      }
+     ],
+     "text": "haemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:bb4439df-8119-5f3b-bf8d-3ac25892e949"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Hb 127"
+     }
+    ],
+    "valueQuantity": {
+     "value": 127,
+     "unit": "g/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/L"
+    }
+   }
+  }
+ ]
+}

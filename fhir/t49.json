@@ -1,0 +1,295 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:9c439bf2-1494-511c-a160-6fff33e90ec7",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t49"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fc252734-9d6f-5d97-bc2f-5263643180c2",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "266569009",
+       "display": "Benign prostatic hyperplasia"
+      }
+     ],
+     "text": "enlarged prostate"
+    },
+    "subject": {
+     "reference": "urn:uuid:9c439bf2-1494-511c-a160-6fff33e90ec7"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Enlarged prostate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:baf71571-42e8-55e1-8228-07f7db51aab6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372509005"
+      }
+     ],
+     "text": "tamsulosin"
+    },
+    "subject": {
+     "reference": "urn:uuid:9c439bf2-1494-511c-a160-6fff33e90ec7"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "tamsulosin 0.4mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 0.4,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: tamsulosin 0.4mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5d5c4f51-e7ce-5df0-97ec-3840141b058c",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "396275006",
+       "display": "Osteoarthritis"
+      }
+     ],
+     "text": "osteoarthritis"
+    },
+    "subject": {
+     "reference": "urn:uuid:9c439bf2-1494-511c-a160-6fff33e90ec7"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Osteoarthritis"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5996527e-d809-5f21-b458-188884953ac4",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387517004"
+      }
+     ],
+     "text": "paracetamol"
+    },
+    "subject": {
+     "reference": "urn:uuid:9c439bf2-1494-511c-a160-6fff33e90ec7"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "paracetamol 500mg QDS",
+      "timing": {
+       "repeat": {
+        "frequency": 4,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 500,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: paracetamol 500mg QDS"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ded02bd3-de31-55c9-bca1-104d56b45408",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7"
+      }
+     ],
+     "text": "haemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:9c439bf2-1494-511c-a160-6fff33e90ec7"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Hb 109"
+     }
+    ],
+    "valueQuantity": {
+     "value": 109,
+     "unit": "g/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ca1902e2-39ca-51b3-8cc8-66db2c476f35",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "386888004"
+      }
+     ],
+     "text": "lansoprazole"
+    },
+    "subject": {
+     "reference": "urn:uuid:9c439bf2-1494-511c-a160-6fff33e90ec7"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Lansoprazole 30mg BD",
+      "timing": {
+       "repeat": {
+        "frequency": 2,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 30,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Lansoprazole 30mg BD"
+     }
+    ]
+   }
+  }
+ ]
+}

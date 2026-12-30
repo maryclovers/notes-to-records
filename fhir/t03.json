@@ -1,0 +1,151 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:fe9599dd-a23c-5859-aeac-c7baeda25d4a",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t03"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d5191149-a35c-51ab-8671-a96da43d6508",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "128053003",
+       "display": "Deep venous thrombosis"
+      }
+     ],
+     "text": "deep vein thrombosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:fe9599dd-a23c-5859-aeac-c7baeda25d4a"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: DVT confirmed"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9ce92479-f13c-5b7c-acc2-72b1ac1ae628",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7"
+      }
+     ],
+     "text": "haemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:fe9599dd-a23c-5859-aeac-c7baeda25d4a"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Hb 131"
+     }
+    ],
+    "valueQuantity": {
+     "value": 131,
+     "unit": "g/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eb3f0cef-b120-5ade-8f94-f1a91d5606ab",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "14682-9"
+      }
+     ],
+     "text": "creatinine"
+    },
+    "subject": {
+     "reference": "urn:uuid:fe9599dd-a23c-5859-aeac-c7baeda25d4a"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: creat 88"
+     }
+    ],
+    "valueQuantity": {
+     "value": 88,
+     "unit": "umol/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "umol/L"
+    }
+   }
+  }
+ ]
+}

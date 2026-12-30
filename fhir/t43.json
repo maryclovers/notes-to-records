@@ -1,0 +1,167 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:5ee0e190-979f-5ab8-a79e-a93c4622dd22",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t43"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:89d4fe78-1042-59dd-9ab6-993b8f5c5678",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "68566005",
+       "display": "Urinary tract infectious disease"
+      }
+     ],
+     "text": "urinary tract infection"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ee0e190-979f-5ab8-a79e-a93c4622dd22"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Water infection"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f715c55f-b285-568c-b821-caccb7fd69c0",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "69896004",
+       "display": "Rheumatoid arthritis"
+      }
+     ],
+     "text": "rheumatoid arthritis"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ee0e190-979f-5ab8-a79e-a93c4622dd22"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Rheumatoid"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:daf1e304-f9f2-5db3-978f-ffbdba7be291",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387381009"
+      }
+     ],
+     "text": "methotrexate"
+    },
+    "subject": {
+     "reference": "urn:uuid:5ee0e190-979f-5ab8-a79e-a93c4622dd22"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "on methotrexate 10mg weekly",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "wk"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 10,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: on methotrexate 10mg weekly"
+     }
+    ]
+   }
+  }
+ ]
+}

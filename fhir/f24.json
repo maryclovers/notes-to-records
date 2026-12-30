@@ -1,0 +1,151 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:24b5b2a6-2917-5d18-bb89-a954c64bf475",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient f24"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:963112c0-b48e-5d1a-8828-c0d5314d72b2",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34714-6"
+      }
+     ],
+     "text": "inr"
+    },
+    "subject": {
+     "reference": "urn:uuid:24b5b2a6-2917-5d18-bb89-a954c64bf475"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: INR 4.8"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.8,
+     "unit": "{INR}",
+     "system": "http://unitsofmeasure.org",
+     "code": "{INR}"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1690c059-5745-57ce-8c7c-3ff99e1b56ac",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "49436004",
+       "display": "Atrial fibrillation"
+      }
+     ],
+     "text": "atrial fibrillation"
+    },
+    "subject": {
+     "reference": "urn:uuid:24b5b2a6-2917-5d18-bb89-a954c64bf475"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: AF"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ee9d1b67-fba4-5dbe-becd-05361ff653d4",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7"
+      }
+     ],
+     "text": "haemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:24b5b2a6-2917-5d18-bb89-a954c64bf475"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Hb 137"
+     }
+    ],
+    "valueQuantity": {
+     "value": 137,
+     "unit": "g/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/L"
+    }
+   }
+  }
+ ]
+}

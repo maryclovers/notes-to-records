@@ -1,0 +1,106 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f0994cf6-e038-5e78-b611-0146ed55c4ff",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t13"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75e20248-fc62-53fb-a15a-57c135835632",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387381009"
+      }
+     ],
+     "text": "methotrexate"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0994cf6-e038-5e78-b611-0146ed55c4ff"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "MTX 20mg weekly",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "wk"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 20,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: MTX 20mg weekly"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e58d1ca4-23f4-5ee2-9315-5c5cf500afd7",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1988-5"
+      }
+     ],
+     "text": "crp"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0994cf6-e038-5e78-b611-0146ed55c4ff"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: CRP 34"
+     }
+    ],
+    "valueQuantity": {
+     "value": 34,
+     "unit": "mg/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/L"
+    }
+   }
+  }
+ ]
+}

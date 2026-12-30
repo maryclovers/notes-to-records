@@ -1,0 +1,181 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:7ac8153a-a697-5d6c-a43b-cf1935f3da6d",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t02"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa417192-b96c-579f-a133-332f778a74b0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "409169006"
+      }
+     ],
+     "text": "tiotropium"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ac8153a-a697-5d6c-a43b-cf1935f3da6d"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "She uses tiotropium 18 micrograms once a day",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 18,
+         "unit": "microgram",
+         "system": "http://unitsofmeasure.org",
+         "code": "ug"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: She uses tiotropium 18 micrograms once a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a28aa0f8-c3e2-502e-bfa3-74320954eb9b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372897005"
+      }
+     ],
+     "text": "salbutamol"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ac8153a-a697-5d6c-a43b-cf1935f3da6d"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "and salbutamol as required",
+      "asNeededBoolean": true
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: and salbutamol as required"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d394c5e9-612a-501a-a347-58ff24e46808",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "59408-5"
+      },
+      {
+       "system": "http://loinc.org",
+       "code": "2708-6"
+      }
+     ],
+     "text": "oxygen level"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ac8153a-a697-5d6c-a43b-cf1935f3da6d"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Oxygen saturations were 91%"
+     }
+    ],
+    "valueQuantity": {
+     "value": 91,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76e90f69-c00b-5b6e-82e4-8dd684ae739a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "764146007"
+      }
+     ],
+     "text": "penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:7ac8153a-a697-5d6c-a43b-cf1935f3da6d"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: She is allergic to penicillin"
+     }
+    ]
+   }
+  }
+ ]
+}

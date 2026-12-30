@@ -1,0 +1,10 @@
+rules {'facts': 117, 'traps': 36, 'asked': 27, 'right': 104, 'sent to a person': 12, 'missed': 1, 'wrong': 2}
+ WRONG
+   ('f18', 'problem', 'cellulitis', 'He had cellulitis in the same leg in 2023', None, None, None)
+   ('f23', 'problem', 'heart attack', 'MI 2018', None, None, None)
+ MISSED
+   ('f10', 'result', 'blood pressure', '128/84')
+ai {'facts': 117, 'traps': 36, 'asked': 36, 'right': 102, 'sent to a person': 14, 'missed': 1}
+ WRONG
+ MISSED
+   ('f21', 'allergy', 'amoxicillin', 'Amoxicillin rash as a child')

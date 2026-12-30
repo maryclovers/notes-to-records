@@ -1,0 +1,99 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e7fc765c-3f90-5746-a5d9-57a0b3e1d4bc",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t36"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bfadd510-af2b-56f1-961f-b8a37592d076",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372756006"
+      }
+     ],
+     "text": "warfarin"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7fc765c-3f90-5746-a5d9-57a0b3e1d4bc"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Warfarin 4mg",
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 4,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Warfarin 4mg"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aff8515e-2224-5bb9-ab63-5f3ac1a6a969",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "34714-6"
+      }
+     ],
+     "text": "inr"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7fc765c-3f90-5746-a5d9-57a0b3e1d4bc"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: INR 2.6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.6,
+     "unit": "{INR}",
+     "system": "http://unitsofmeasure.org",
+     "code": "{INR}"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+# f01
+66M. {C copd|COPD}, {C htn|HTN}. {M tiotropium;18 ug;1/d|Tiotropium 18 micrograms OD}, {M amlodipine;10 mg;1/d|amlodipine 10mg OD}. {O spo2;92|SpO2 92%}, {O bp;140/76|BP 140/76}. {X stopped|Salbutamol inhaler ran out, stopped using it}.
+# f02
+Dear Dr Khan, she has {C af|atrial fibrillation} and {C hf|heart failure}. {M bisoprolol;3.75 mg;1/d|Bisoprolol 3.75 mg once daily}, {M apixaban;5 mg;2/d|apixaban 5 mg twice daily}. {O hr;78|Heart rate 78}, {O bp;122/70|blood pressure 122/70}. Her {X family|daughter has epilepsy}.
+# f03
+Ward. {C cellulitis|Cellulitis} R arm. {A penicillin|Penicillin allergy, throat closed up}. {M clarithromycin;500 mg;2/d|Clarithromycin 500mg BD}. {M simvastatin;20 mg;1/d|Simvastatin 20mg nocte} on the chart, these two should not mix. {O temp;38.3|Temp 38.3}, {O crp;96|CRP 96}.
+# f04
+{C ra|RA} review. {M methotrexate;17.5 mg;1/wk|Methotrexate 17.5mg weekly}, {M folic acid;5 mg;1/wk|folic acid 5mg weekly}. {O hb;121|Hb 121}, {O creat;77|creat 77}. {X neg|No chest infection}. {X future|Might add hydroxychloroquine}.
+# f05
+Seen at home. {C stroke|Stroke} in the spring. {M clopidogrel;75 mg;1/d|Clopidogrel 75mg OD}. {M atorvastatin;20 mg;1/d|Atorvastatin 20mg ON}. {X stopped|Aspirin stopped when clopidogrel started}. {O bp;156/88|BP 156/88}.
+# f06
+{C t2dm|Type 2 diabetes}. {O hba1c;53|HbA1c 53}, {X old|was 61}. {M metformin;500 mg;3/d|Metformin 500mg TDS}, {M dapagliflozin;10 mg;1/d|dapagliflozin 10mg OD}. {O wt;97.3|97.3 kg}. {O egfr;74|eGFR 74}.
+# f07
+Telephone. {C uti|UTI} again. {M trimethoprim;200 mg;2/d|Trimethoprim 200mg BD} 7 days. {X neg|Not on methotrexate}, checked. {C gord|GORD}, {M omeprazole;20 mg;1/d|omeprazole 20mg OD}.
+# f08
+{C epilepsy|Epilepsy}. {M lamotrigine;100 mg;2/d|Lamotrigine 100mg BD}, {X old|went up from 75mg in November}. {O wt;58|Wt 58kg}. {X query|?pregnant}, test today. {X neg|No fits since summer}.
+# f09
+Dear colleague, thank you for asking me to see this lady with {C migraine|migraine}. {X stopped|Topiramate gave her pins and needles and was stopped}. She now takes {M amitriptyline;20 mg;1/d|amitriptyline 20 mg at night}. {O bp;112/68|BP 112/68}. Her {X family|sister gets migraines too}.
+# f10
+Post natal. {C ida|Iron deficiency anaemia}, {O hb;91|Hb 91}. {M ferrous sulfate;200 mg;1/d|Ferrous sulphate 200mg daily}. {M paracetamol;1000 mg;4/d|Paracetamol 1g QDS}. {X avoid|No codeine as breastfeeding}. {O bp;128/84|128/84}.
+# f11
+{C gout|Gout} flare L ankle. {M naproxen;250 mg;3/d|Naproxen 250mg TDS}, {M lansoprazole;15 mg;1/d|lansoprazole 15mg OD} with it. {O urate;468|Urate 468}. {X future|Allopurinol to start in 4 weeks}. {O egfr;69|eGFR 69}.
+# f12
+Blood pressure review. {C htn|Hypertension}. {M losartan;50 mg;1/d|Losartan 50mg OD}, {X future|to go up to 100mg if still high next month}. {O bp;148/92|BP today 148/92}. {A ramipril|Ramipril gave him a cough, cannot take it}. {O k;4.4|K 4.4}.
+# f13
+{C hypothyroid|Hypothyroidism}. {M levothyroxine;100 ug;1/d|Levothyroxine 100 micrograms OD}. {O tsh;5.8|TSH 5.8}. She admits missing doses. {C depression|Depression}, {M sertraline;50 mg;1/d|sertraline 50mg OD}. {X neg|No plans to harm herself}.
+# f14
+A&E. Fell off a ladder. {X neg|No fracture}. {M codeine;30 mg;4/d|Codeine 30mg QDS}. {O hr;88|HR 88}, {O bp;134/80|BP 134/80}, {O spo2;99|sats 99%}. {A latex|Latex allergy}. {C asthma|Asthma}, {M salbutamol;;prn|salbutamol prn}.
+# f15
+{C ckd3|CKD 3}. {O egfr;33|eGFR 33}, {X old|39 last year}. {O k;5.7|K 5.7}. {X stopped|Spironolactone stopped today}. {M furosemide;20 mg;1/d|Furosemide 20mg OM}. {O na;134|Na 134}. {X avoid|Keep off ibuprofen}.
+# f16
+Child, 6. {C asthma|Asthma}. {M prednisolone;20 mg;1/d|Prednisolone 20mg OD} for 3 days. {O wt;21|21 kg}, {O hr;128|HR 128}, {O spo2;95|sats 95%}. {X family|Mum has eczema}. {A egg|Allergic to egg}.
+# f17
+{C t1dm|Type 1 diabetes}. {M insulin glargine;18 [IU];1/d|Lantus 18 units at night}. {O hba1c;59|HbA1c 59}. {X query|Coeliac screen sent}. {C hypothyroid|Underactive thyroid}, {M levothyroxine;75 ug;1/d|levothyroxine 75mcg OD}.
+# f18
+Dear Dr Evans, he had {C dvt|a DVT} confirmed yesterday. {M apixaban;10 mg;2/d|Apixaban 10 mg twice a day}. {X past|He had cellulitis in the same leg in 2023}. {O wt;112|Weight 112 kg}, {O creat;95|creatinine 95}.
+# f19
+{C bph|BPH}. {M tamsulosin;400 ug;1/d|Tamsulosin 400mcg OD}. {C oa|OA knees}, {X stopped|naproxen 500mg BD} from his wife's supply, {X avoid|told him to stop that}. {O bp;162/90|BP 162/90}.
+# f20
+Pharmacy call. Script says {M methotrexate;2.5 mg;|methotrexate 2.5mg tablets, take as directed}. Patient thinks it is every day. Ringing the surgery. {C psoriasis|Psoriasis}.
+# f21
+{C pneumonia|Pneumonia}, day 3. {M doxycycline;200 mg;1/d|Doxycycline 200mg OD}. {O temp;37.1|T 37.1}, {X old|39.4 on arrival}. {O crp;140|CRP 140}. {A amoxicillin|Amoxicillin rash as a child}. {O spo2;96|SpO2 96%}.
+# f22
+{C osteoporosis|Osteoporosis}. {M alendronic acid;70 mg;1/wk|Alendronic acid 70mg once a week}, takes it Mondays. {X family|Mother broke her hip}. {X neg|No reflux}. {O egfr;55|eGFR 55}.
+# f23
+{C angina|Angina}. {M aspirin;75 mg;1/d|Aspirin 75mg OD}, {M bisoprolol;7.5 mg;1/d|bisoprolol 7.5mg OD}, {M atorvastatin;80 mg;1/d|atorvastatin 80mg OD}. {O hr;54|Pulse 54}. {X past|MI 2018}. {X query|?for angiogram}.
+# f24
+Medication check. {X stopped|Warfarin 5mg OD}, {O inr;4.8|INR 4.8} so {X stopped|warfarin held for two days}. {C af|AF}. {X neg|No bleeding}. {O hb;137|Hb 137}.
+# f25
+{C anxiety|Anxiety}. {M citalopram;10 mg;1/d|Citalopram 10mg OD}, {X old|down from 20mg}. {X stopped|Diazepam finished last week}. {X family|Brother has type 1 diabetes}. {O bp;118/74|BP 118/74}, {O wt;66|weight 66kg}.

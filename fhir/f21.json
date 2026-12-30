@@ -1,0 +1,202 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:bbf31f3b-23a5-5402-b2f7-4c0f64b9318c",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient f21"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2d1933e6-0072-5bf3-8b59-5959df0205f4",
+   "resource": {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "233604007",
+       "display": "Pneumonia"
+      }
+     ],
+     "text": "pneumonia"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbf31f3b-23a5-5402-b2f7-4c0f64b9318c"
+    },
+    "recordedDate": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: Pneumonia"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3785315f-1dae-56b3-93b6-9d220b577fdc",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372478003"
+      }
+     ],
+     "text": "doxycycline"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbf31f3b-23a5-5402-b2f7-4c0f64b9318c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "Doxycycline 200mg OD",
+      "timing": {
+       "repeat": {
+        "frequency": 1,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 200,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: Doxycycline 200mg OD"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:95ac4565-1276-5208-b82d-42c9958cebbf",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1988-5"
+      }
+     ],
+     "text": "crp"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbf31f3b-23a5-5402-b2f7-4c0f64b9318c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: CRP 140"
+     }
+    ],
+    "valueQuantity": {
+     "value": 140,
+     "unit": "mg/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b903db8e-bf32-5ad9-894c-157af4bb3d79",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "59408-5"
+      },
+      {
+       "system": "http://loinc.org",
+       "code": "2708-6"
+      }
+     ],
+     "text": "oxygen level"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbf31f3b-23a5-5402-b2f7-4c0f64b9318c"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: SpO2 96%"
+     }
+    ],
+    "valueQuantity": {
+     "value": 96,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  }
+ ]
+}

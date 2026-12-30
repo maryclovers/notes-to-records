@@ -1,0 +1,151 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-30T10:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ddb4e57e-3657-5718-bdd3-43d698199725",
+   "resource": {
+    "resourceType": "Patient",
+    "name": [
+     {
+      "text": "Made-up patient t38"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76daab8e-da64-5b53-9b45-bb6edada80b5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "372687004"
+      }
+     ],
+     "text": "amoxicillin"
+    },
+    "subject": {
+     "reference": "urn:uuid:ddb4e57e-3657-5718-bdd3-43d698199725"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "dosage": [
+     {
+      "text": "amox 500mg TDS 5/7",
+      "timing": {
+       "repeat": {
+        "frequency": 3,
+        "period": 1,
+        "periodUnit": "d"
+       }
+      },
+      "doseAndRate": [
+       {
+        "doseQuantity": {
+         "value": 500,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        }
+       }
+      ]
+     }
+    ],
+    "note": [
+     {
+      "text": "From the note: amox 500mg TDS 5/7"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b54629f9-1e69-57bf-8b69-42a692395db3",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "59408-5"
+      },
+      {
+       "system": "http://loinc.org",
+       "code": "2708-6"
+      }
+     ],
+     "text": "oxygen level"
+    },
+    "subject": {
+     "reference": "urn:uuid:ddb4e57e-3657-5718-bdd3-43d698199725"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: SpO2 89%"
+     }
+    ],
+    "valueQuantity": {
+     "value": 89,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c8663847-9f3c-567a-a369-c02e4b6ec72b",
+   "resource": {
+    "resourceType": "Observation",
+    "status": "preliminary",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "vital-signs"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8310-5"
+      }
+     ],
+     "text": "temperature"
+    },
+    "subject": {
+     "reference": "urn:uuid:ddb4e57e-3657-5718-bdd3-43d698199725"
+    },
+    "effectiveDateTime": "2026-12-30T10:00:00Z",
+    "note": [
+     {
+      "text": "From the note: temp 37.6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 37.6,
+     "unit": "Cel",
+     "system": "http://unitsofmeasure.org",
+     "code": "Cel"
+    }
+   }
+  }
+ ]
+}

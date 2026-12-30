@@ -1,0 +1,100 @@
+# t01
+58M diabetic review. {C t2dm|Type 2 diabetes}, {O hba1c;71|HbA1c now 71}, {X old|it was 63 in the summer}. {M metformin;1000 mg;2/d|Metformin 1g BD}, {M gliclazide;80 mg;1/d|gliclazide 80mg OM}. {O wt;104|Weight 104kg}. {O bp;138/82|BP 138/82}. {X family|Mum had kidney disease}.
+# t02
+Dear Dr Osei, I reviewed this 77 year old woman with {C copd|COPD} in clinic. She uses {M tiotropium;18 ug;1/d|tiotropium 18 micrograms once a day} and {M salbutamol;;prn|salbutamol as required}. Oxygen saturations were {O spo2;91|91%}. She has never had {X neg|asthma}. She is {A penicillin|allergic to penicillin}, which gave her a swollen face.
+# t03
+Seen on ward. {C dvt|DVT} confirmed on scan R leg. {M apixaban;10 mg;2/d|Apixaban 10mg BD} for a week then 5mg BD. {X stopped|Aspirin stopped}. {O hb;131|Hb 131}, {O creat;88|creat 88}. {X neg|No signs of cellulitis}.
+# t04
+{C gout|Gout} again, third time this year. {O urate;512|Urate 512}. {M colchicine;500 ug;2/d|Colchicine 500 mcg BD} now, will start allopurinol {X future|once it settles}. {C ckd3|CKD 3}, {O egfr;44|eGFR 44}, so {X avoid|no ibuprofen}.
+# t05
+Nurse clinic. BP check, {C htn|high blood pressure}. {O bp;162/94|162/94 today}, {X old|home readings about 150/90}. On {M ramipril;10 mg;1/d|ramipril 10mg once a day}. {X stopped|Could not take amlodipine, ankles swelled}. {O wt;78.4|78.4 kg}.
+# t06
+Phone. Husband says she is {X query|maybe having a stroke}, face drooping. Told to ring 999 now. She has {C af|AF} and takes {M warfarin;3 mg;1/d|warfarin 3mg at night}. {O inr;1.4|Last INR 1.4}, below range.
+# t07
+{C epilepsy|Epilepsy}, last fit 8 months ago. {M levetiracetam;750 mg;2/d|Levetiracetam 750mg BD}, {X old|up from 500mg}. Not driving. {X stopped|Came off sodium valproate} as she wants a baby. {M folic acid;5 mg;1/d|Folic acid 5mg OD}.
+# t08
+Post op day 1 knee replacement for {C oa|osteoarthritis}. {M paracetamol;1000 mg;4/d|Paracetamol 1g QDS}, {M codeine;30 mg;4/d|codeine 30mg QDS}. {O hr;96|HR 96}, {O bp;104/62|BP 104/62}, {O temp;37.2|T 37.2}. {O hb;92|Hb 92}, {X old|pre op 124}. {A morphine|Morphine made her confused, please avoid}.
+# t09
+Thank you for referring this 45 year old teacher with {C migraine|migraines}. She has tried {X stopped|amitriptyline without benefit}. I have started {M candesartan;4 mg;1/d|candesartan 4 mg daily}. Her {O bp;118/70|blood pressure was 118/70}. There is a {X family|family history of epilepsy in a brother}.
+# t10
+Admitted with {C hf|HF}, legs swollen to the knee. {O wt;96.2|Wt 96.2}. {M furosemide;80 mg;1/d|Furosemide 80mg OD}, {X old|was on 40mg at home}. {M bisoprolol;5 mg;1/d|Bisoprolol 5mg OD}. {X stopped|Spironolactone held}, {O k;5.9|K+ 5.9}. {O na;129|Na 129}.
+# t11
+{C uti|UTI}, burning and going all the time. {M nitrofurantoin;50 mg;4/d|Nitrofurantoin 50mg four times a day} 3 days. {A trimethoprim|Trimethoprim brings her out in hives}. {O temp;37.9|Temp 37.9}. No loin pain, {X neg|not pregnant}.
+# t12
+Annual review, 69F. {C osteoporosis|Osteoporosis} after a wrist fracture. {M alendronic acid;70 mg;1/wk|Alendronic acid 70mg every Sunday}. {C gord|Reflux} is better on {M lansoprazole;15 mg;|lansoprazole 15mg}. {O egfr;61|eGFR 61}. Her {X family|mother had osteoporosis} as well.
+# t13
+R/V clinic {C ra|RA}. {M methotrexate;20 mg;1/wk|MTX 20mg weekly}, Mondays. {M folic acid;5 mg;1/wk|Folic acid 5mg, Fridays}. {O crp;34|CRP 34}, {X old|last time 12}. Hands sore. {X stopped|Hydroxychloroquine stopped by eye clinic}.
+# t14
+{C ida|Iron deficiency anaemia}, {O hb;86|haemoglobin 86}. {M ferrous sulfate;200 mg;1/d|Ferrous sulfate 200mg once daily}. Heavy periods. {X query|Coeliac to be ruled out}, bloods sent. Takes nothing else.
+# t15
+Dear colleague, this gentleman had an {C mi|MI} in October. He now takes {M aspirin;75 mg;|aspirin 75 mg}, {M clopidogrel;75 mg;|clopidogrel 75 mg}, {M atorvastatin;80 mg;1/d|atorvastatin 80 mg at night} and {M bisoprolol;1.25 mg;|bisoprolol 1.25 mg}. {O bp;126/74|BP 126/74}, {O hr;58|pulse 58}. He {X neg|has had no angina} since.
+# t16
+{C bph|BPH}, up 4 times a night. Start {M tamsulosin;400 ug;1/d|tamsulosin 400 micrograms OD}. Warned about dizziness, {O bp;112/68|BP 112/68}. {C htn|HTN}, {M losartan;50 mg;1/d|losartan 50mg OD}. PSA awaited, {X query|?prostate cancer}.
+# t17
+Asthma attack. {C asthma|Asthmatic}, {O pef;210|PF 210}, usual 450. {O spo2;94|Sats 94%}, {O hr;118|HR 118}. {M prednisolone;40 mg;1/d|Prednisolone 40mg OD} 5 days. {A penicillin|Pen allergic}. {X neg|No pneumonia on X-ray}.
+# t18
+Mental health review. {C anxiety|Anxiety}, sleeping badly. {M sertraline;100 mg;|Sertraline 100mg}, {X old|increased from 50}. {X stopped|Propranolol did nothing for her, stopped}. {X neg|No thoughts of harming herself}. {X family|Dad has bipolar}.
+# t19
+{C t1dm|T1DM} since age 9. {M insulin glargine;22 [IU];1/d|Glargine 22 units at bedtime}, rapid insulin with meals. {O hba1c;66|HbA1c 66}. Two hypos this month. {O wt;63|63kg}. Feet fine, {X neg|no neuropathy}.
+# t20
+Discharge summary. {C pneumonia|Community acquired pneumonia}. {M amoxicillin;500 mg;3/d|Amoxicillin 500mg TDS} to finish 3 Jan. {X stopped|Clarithromycin given in hospital, now finished}. {M ramipril;;|Ramipril restarted, GP to confirm dose}. {O crp;41|CRP 41}, {X old|peak 233}. {O egfr;58|eGFR 58}.
+# t21
+Podiatry. {C t2dm|T2DM}. Ulcer L heel, {C cellulitis|surrounding cellulitis}. {M flucloxacillin;1000 mg;4/d|Fluclox 1g QDS}. {O temp;38.4|38.4 deg}. {X query|Osteomyelitis?} MRI booked.
+# t22
+80F fell in kitchen. {C af|AF}, {M apixaban;2.5 mg;2/d|apixaban 2.5mg BD}. {O bp;98/54|Lying BP 98/54}. {X stopped|Stop ramipril today}. {O na;131|Na 131}, {O k;3.4|K 3.4}. {X neg|No head injury}. {X family|Husband has dementia}.
+# t23
+Medication review with pharmacist. {M simvastatin;40 mg;1/d|Simvastatin 40mg nocte}, {M clarithromycin;500 mg;2/d|clarithromycin 500mg BD} from the walk-in centre, these should not go together. {C hyperchol|High cholesterol}. {X neg|Not diabetic}.
+# t24
+{C hypothyroid|Hypothyroid}, {X old|levothyroxine 125mcg OD}, {O tsh;0.1|TSH 0.1} so too much. Drop {M levothyroxine;100 ug;|to 100mcg}. {O hr;92|Pulse 92}. {X neg|No AF on ECG}.
+# t25
+Dear Dr Lim, she has {C psoriasis|psoriasis} on the elbows and scalp. {X future|If creams fail we could think about methotrexate}. She drinks 20 units a week. {O bp;141/88|BP 141/88}, {O wt;88|weight 88 kg}. No regular medicines.
+# t26
+{C stroke|Stroke} in September, left arm weak. {M clopidogrel;75 mg;1/d|Clopidogrel 75mg OD}, {M atorvastatin;40 mg;1/d|atorvastatin 40mg ON}, {M amlodipine;10 mg;1/d|amlodipine 10mg OD}. {O bp;144/80|BP 144/80}. {A aspirin|Aspirin gave him a stomach bleed}.
+# t27
+Child's mum worried about {C eczema|eczema}. Emollients. {X family|Dad has asthma and hay fever}. {O wt;14.2|Wt 14.2 kg}, {O temp;36.8|T 36.8}. {X neg|Not infected}. {A egg|Egg allergy}, carries nothing for it.
+# t28
+{C angina|Angina}, once a fortnight on hills. {M bisoprolol;10 mg;|Bisoprolol 10mg}, {M aspirin;75 mg;|aspirin 75mg}. {O hr;52|HR 52}. {X query|Referred ?needs stent}. {X stopped|Diltiazem was stopped before the bisoprolol went in}.
+# t29
+Renal clinic. {C ckd3|CKD stage 3}. {O egfr;38|eGFR 38}, {X old|41 six months ago}. {O k;5.4|Potassium 5.4}. {M dapagliflozin;10 mg;1/d|Dapagliflozin 10mg OD} started. {M ramipril;2.5 mg;1/d|Ramipril 2.5mg OD}. {X avoid|Avoid naproxen and the like}.
+# t30
+Called re results. {O hb;104|Hb 104}, {O crp;8|CRP 8}. {X query|?iron deficiency}, ferritin to follow. Takes {M naproxen;500 mg;2/d|naproxen 500mg BD} for back pain, with {M omeprazole;20 mg;1/d|omeprazole 20mg OD}.
+# t31
+79M, {C hf|HFrEF}. {M furosemide;40 mg;2/d|Furosemide 40mg BD}, {M spironolactone;25 mg;1/d|spironolactone 25mg OD}, {M dapagliflozin;10 mg;1/d|dapagliflozin 10mg OD}. {O k;4.8|K 4.8}, {O egfr;47|eGFR 47}, {O wt;71.6|wt 71.6}. {A ramipril|Ramipril caused angioedema, never again}.
+# t32
+Travel clinic. Going to Ghana. {M doxycycline;100 mg;1/d|Doxycycline 100mg daily} for malaria. {X neg|No epilepsy}, {X neg|no depression}. {C asthma|Mild asthma}, {M salbutamol;;prn|salbutamol prn}. {O wt;70|70 kg}.
+# t33
+{C gout|Gout}. {M allopurinol;300 mg;1/d|Allopurinol 300mg OD}, {X old|100mg to start with, back in May}. {O urate;298|Urate 298}, on target. {X stopped|Finished the colchicine}. {C htn|Hypertension}, {M losartan;100 mg;|losartan 100mg}.
+# t34
+A&E. {X query|Query MI}, trop negative twice so not that. {C gord|GORD}. {M omeprazole;40 mg;1/d|Omeprazole 40mg OD} for 4 weeks. {O bp;150/90|150/90}, {O hr;88|88 bpm}, {O spo2;98|98% RA}.
+# t35
+Dear Dr Patel, he has {C t2dm|type two diabetes} and {C ckd3|stage 3 kidney disease}. {X stopped|Metformin was stopped last month} when his eGFR fell. It is {O egfr;29|now 29}. He takes {M gliclazide;40 mg;2/d|gliclazide 40 mg twice daily}. {O hba1c;69|HbA1c 69 mmol/mol}.
+# t36
+{C dvt|DVT} 2 months ago. {M warfarin;4 mg;|Warfarin 4mg}, {O inr;2.6|INR 2.6}. Had {X stopped|ibuprofen 400mg TDS} from the supermarket for her knee, told to stop. {X family|Aunt had a clot too}.
+# t37
+Home visit. 91F. {C oa|OA hips}, {C hf|heart failure}, {C af|AF}. Not eating. {M digoxin;62.5 ug;1/d|Digoxin 62.5 micrograms OD}. {O hr;48|Pulse 48}, {O bp;108/60|BP 108/60}. {O k;3.1|K 3.1}. {X query|Digoxin toxicity possible}.
+# t38
+{C copd|COPD} flare up. {M prednisolone;30 mg;1/d|Pred 30mg OD} 5/7, {M amoxicillin;500 mg;3/d|amox 500mg TDS} 5/7. {O spo2;89|SpO2 89%}, {O temp;37.6|temp 37.6}. {X old|Normally 92%}. {X neg|No CO2 retention before}.
+# t39
+Baby clinic, mum's own check. {C ida|Low iron anaemia} after the birth, {O hb;98|Hb 98}. {M ferrous sulfate;200 mg;1/d|Ferrous sulphate 200mg OD}. Breastfeeding. {X past|Had depression after her first}, {X neg|mood good now}. {O bp;116/72|116/72}.
+# t40
+{C epilepsy|Epilepsy}. {M sodium valproate;600 mg;2/d|Sodium valproate 600mg BD}. {O wt;84|84kg}. {O na;138|Na 138}. {X stopped|Lamotrigine rash in 2019, stopped}. {A lamotrigine|Lamotrigine allergy on record}.
+# t41
+Pre op check. {C htn|HTN}, {C hyperchol|raised cholesterol}. {M amlodipine;5 mg;|Amlodipine 5mg}, {M simvastatin;20 mg;|simva 20mg}. {O bp;136/84|136/84}, {O hb;142|Hb 142}, {O creat;79|creatinine 79}. {A latex|Latex allergy}. {X past|Appendix out 1998}.
+# t42
+{C depression|Depression}. Feels {X neg|not anxious} but flat. {M citalopram;20 mg;|Citalopram 20mg}, wants to go up, {X future|40mg next month if no better}. {M amitriptyline;10 mg;1/d|Amitriptyline 10mg at night} for sleep.
+# t43
+{C uti|Water infection}. {X stopped|Trimethoprim 200mg BD} 3 days. {C ra|Rheumatoid}, on {M methotrexate;10 mg;1/wk|methotrexate 10mg weekly}. Pharmacist rang, these two together are dangerous. {X stopped|Trimethoprim cancelled}.
+# t44
+Dear Dr Hughes, he had a {X past|heart attack in 2011} and has been well since. He has {C angina|stable angina}. {M aspirin;75 mg;1/d|Aspirin 75 mg once a day}, {M atorvastatin;80 mg;|atorvastatin 80 mg}. {O bp;128/76|Blood pressure 128/76}, {O wt;90|weight 90 kg}. {X family|Both parents had type 2 diabetes}.
+# t45
+{C migraine|Migraine} with aura. {X avoid|So not the combined pill}. {M amitriptyline;25 mg;1/d|Amitriptyline 25mg ON}. {O bp;122/80|BP 122/80}. {A codeine|Codeine makes her vomit}, asks not to have it.
+# t46
+{C hypothyroid|Hypothyroidism}, {O tsh;2.4|TSH 2.4}, happy on {M levothyroxine;50 ug;1/d|levothyroxine 0.05mg OD}. {C osteoporosis|Osteoporosis}, {M alendronic acid;70 mg;1/wk|alendronate 70mg once weekly}. {O egfr;72|eGFR 72}.
+# t47
+Ward. {O temp;39.1|Spiking 39.1}. {O crp;287|CRP 287}. {X query|?pneumonia ?UTI}, cultures sent. {A penicillin|Penicillin anaphylaxis}. {M doxycycline;100 mg;2/d|Doxycycline 100mg BD}. {X avoid|NOT for co-amoxiclav}. {O bp;92/50|BP 92/50}, {O hr;124|HR 124}.
+# t48
+Seen with carer. {C t2dm|T2DM}. {M insulin glargine;14 [IU];1/d|Lantus 14u at night}. {M metformin;500 mg;1/d|Metformin 500mg with tea}, the box says twice a day. {O hba1c;84|HbA1c 84}. {X neg|No ulcers}.
+# t49
+{C bph|Enlarged prostate}, {M tamsulosin;0.4 mg;|tamsulosin 0.4mg}. {C oa|Osteoarthritis}, {M paracetamol;500 mg;4/d|paracetamol 500mg QDS}. {X stopped|Naproxen stopped, ulcer}. {O hb;109|Hb 109}. {M lansoprazole;30 mg;2/d|Lansoprazole 30mg BD}.
+# t50
+{C psoriasis|Psoriasis} much better. {M methotrexate;7.5 mg;1/wk|Methotrexate 7.5mg once a week}, {M folic acid;5 mg;1/wk|folic acid 5mg once a week}. {O creat;91|Creat 91}, {O hb;127|Hb 127}. {X neg|No joint pain}. {X family|Son has it now as well}.
