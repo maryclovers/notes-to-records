@@ -2,6 +2,8 @@
 
 **Whose stroke was it?**
 
+**[Try it](https://maryclovers.github.io/notes-to-records/)**
+
 "Mum had a stroke." Get that wrong and it is on her daughter's record for life.
 
 Hospitals have years of notes like that, just typing. When they move to a new system, somebody has to pull out the problems, the medicines, the allergies and the results and put each one in the right box. This does that with a small AI, and it asks a person when it is not sure. All the notes are made up and I wrote them.
